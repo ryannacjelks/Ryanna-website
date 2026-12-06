@@ -81,7 +81,7 @@ Live checks covered narrow reflow at approximately 340 CSS pixels and desktop la
 
 “Email me” opens contact choices directly on the page rather than relying only on a `mailto:` handler, which requires a configured email app.
 
-- **Open email app:** uses `mailto:ryajelks@iu.edu`.
+- **Open email app:** uses `mailto:ryannajelks@gmail.com`.
 - **Compose in Gmail / Outlook:** opens a browser-based draft addressed to Ryanna; the visitor signs in if needed and sends it themselves.
 - **Copy email address:** uses the browser Clipboard API and announces success. If copying is unavailable or denied, the address field is selected for manual copying.
 - The expandable choices and email links remain available without JavaScript. The copy button appears when JavaScript is active.
