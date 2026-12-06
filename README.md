@@ -164,3 +164,7 @@ After publishing:
 Unity Hub case studies include an original-screen gallery with enlarged Home, Discover, and Profile screenshots. The native dialog supports previous/next controls, Left/Right keys, zoom buttons, fit-to-screen, scrollable detail inspection, Escape to close, and focus return. Original image links are also available.
 
 Original Unity Hub screens and five user-supplied Twitch Figma flow-board screenshots are stored in the repository. Twitch boards follow Plan → Build the hype → Climb together → Summit and after → When time runs out. They retain the supplied annotations and are separate from the AI-composed preview. Meta currently uses a composed preview and links to Figma; do not label crops of composed illustrations as original screenshots. To add original exports, place them in `images/` and add their paths, titles, and alt text to `originalScreens` in `app.js`.
+
+### Twitch Figma export
+
+`community-climb-figma.pdf` is the supplied original 66-page Figma export. The Twitch case study links to it as **View Figma export (PDF)** alongside the existing challenge presentation (`P2T5_Twitch.pdf`) and interactive Figma design. The flow-board gallery remains available for on-page inspection.
