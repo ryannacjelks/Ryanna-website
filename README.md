@@ -158,3 +158,9 @@ After publishing:
 - Verify pinned-note clicks and dragging, matching description colors, project icons, Figma and PDF links, resume downloads, stacked-folder navigation, and the skills carousel.
 - Check a narrow screen layout and keyboard navigation, including Escape and focus return from dialogs.
 - Open “Email me,” verify the compose links address the correct recipient, and check the copy-address confirmation and manual-copy fallback.
+
+## Inspect original prototype screens
+
+Unity Hub case studies include an original-screen gallery with enlarged Home, Discover, and Profile screenshots. The native dialog supports previous/next controls, Left/Right keys, zoom buttons, fit-to-screen, scrollable detail inspection, Escape to close, and focus return. Original image links are also available.
+
+Only original Unity Hub screenshots are currently stored in the repository. Twitch and Meta use composed preview illustrations and link to Figma; do not label crops of these illustrations as original screenshots. To add original exports, place them in `images/` and add their paths, titles, and alt text to `originalScreens` in `app.js`.

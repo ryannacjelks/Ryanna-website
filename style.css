@@ -523,3 +523,21 @@ dialog.has-case-study{width:min(960px,calc(100% - 24px));padding:clamp(20px,4vw,
 .work-card-caption{align-items:flex-start}
 .work-card-caption>span{padding-top:7px}
 .case-study .case-subtitle{max-width:42ch}
+
+/* Original screens remain distinct from composed project previews. */
+.screen-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.screen-thumb{min-width:0;padding:16px;border:1px solid #8065ab;border-radius:12px;background:#ffffff85;text-align:left}
+.screen-thumb img{display:block;width:100%;height:240px;object-fit:contain;margin-bottom:14px}
+.screen-thumb span,.screen-thumb small{display:block;font-size:16px;line-height:1.5}
+.screen-thumb small{font-size:14px;text-decoration:underline;margin-top:6px}
+dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh - 24px);max-height:calc(100dvh - 24px);padding:20px;background:#f5f0fc;color:#3e3552;overflow:hidden;box-sizing:border-box}
+.screen-viewer[open]{display:flex;flex-direction:column;gap:12px}
+.screen-viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-shrink:0}
+.screen-viewer .screen-viewer-bar h2{font:400 clamp(20px,3vw,30px)/1.3 Georgia;letter-spacing:0;padding:0;margin:0;clear:none}
+.screen-viewer button,.screen-viewer-controls a{min-width:44px;min-height:44px;padding:8px 14px;border:1px solid #8065ab;border-radius:8px;background:white;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+.screen-viewer-controls{display:flex;flex-wrap:wrap;gap:8px;flex-shrink:0}
+.screen-viewer .screen-viewer-status{font-size:14px;line-height:1.5;margin:0;flex-shrink:0}
+.screen-viewport{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:#17131e;border-radius:8px;padding:16px;text-align:center}
+.screen-viewport img{display:block;height:auto;margin:0 auto;object-fit:contain}
+.screen-viewport:focus-visible{outline:3px solid #785a85;outline-offset:3px}
+@media(max-width:600px){.screen-grid{grid-template-columns:1fr}.screen-thumb{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:8px 16px}.screen-thumb img{grid-row:span 2;height:160px;margin:0}.screen-thumb small{align-self:start}.screen-viewer-controls{gap:6px}.screen-viewer-controls button,.screen-viewer-controls a{padding:8px 10px}dialog.screen-viewer{padding:12px}.screen-viewport{padding:10px}}
