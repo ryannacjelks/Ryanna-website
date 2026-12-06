@@ -737,7 +737,7 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .journey-count{flex-shrink:0;padding:6px 12px;border:1px solid var(--journey-accent);border-radius:30px;font:13px/1.5 monospace}
 .project-journey .journey-summary{font-size:16px;line-height:1.75;margin:16px 0 26px;max-width:62ch;color:var(--journey-ink)}
 .journey-steps{display:grid;grid-template-columns:repeat(var(--flow-count),minmax(0,1fr));gap:22px;padding:0;list-style:none;margin:0}
-.journey-step{position:relative;min-width:0;border:1px solid var(--journey-accent);border-radius:14px;padding:18px 16px;background:color-mix(in srgb,var(--journey-bg) 94%,var(--journey-ink) 6%)}
+.journey-step{position:relative;min-width:0;border:1px solid var(--journey-accent);border-radius:14px;padding:18px 16px;background:color-mix(in srgb,var(--journey-bg) 94%,white 6%)}
 .journey-step:not(:last-child)::after{content:"";position:absolute;left:calc(100% + 1px);top:42px;width:20px;height:2px;background:var(--journey-accent)}
 .journey-step:not(:last-child)::before{content:"";position:absolute;right:-20px;top:38px;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid var(--journey-accent)}
 .journey-step-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}
@@ -747,7 +747,7 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .journey-actor{display:block;font:12px/1.6 monospace;letter-spacing:.3px;margin-bottom:8px;color:var(--journey-ink)}
 .project-journey .journey-step h4{font:600 18px/1.35 Arial,sans-serif;letter-spacing:-.3px;margin:0 0 12px;color:var(--journey-ink)}
 .project-journey .journey-step p{font-size:16px;line-height:1.65;margin:0;color:var(--journey-ink)}
-.journey-destination{display:flex;gap:12px;align-items:flex-start;margin-top:22px;padding:16px 18px;border-radius:12px;background:color-mix(in srgb,var(--journey-bg) 88%,var(--journey-ink) 12%)}
+.journey-destination{display:flex;gap:12px;align-items:flex-start;margin-top:22px;padding:16px 18px;border-radius:12px;background:color-mix(in srgb,var(--journey-bg) 88%,white 12%)}
 .journey-destination>span{font-size:23px;line-height:1.3;color:var(--journey-ink)}
 .project-journey .journey-destination p{font-size:15px;line-height:1.65;margin:0;color:var(--journey-ink)}
 @media(max-width:850px){
