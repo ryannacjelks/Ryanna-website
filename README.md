@@ -18,6 +18,12 @@ A personal portfolio showcasing UX/UI design, human-centered computing, and comm
 - **Email contact options:** “Email me” expands to offer the visitor’s email app, Gmail, Outlook, and a copy-address button. The address is also available in a read-only field for manual copying.
 - **Accessibility features:** skip link, visible focus styles, keyboard-operated project buttons and dialogs, readable labels, generous controls, scrollable dialogs, reduced-motion support, forced-color focus styles, and print styles.
 
+## Project case studies
+
+Twitch, Meta, and Unity Hub open expanded case studies from both the cork board and All Work gallery. Each uses the same structure: challenge, personal contribution, prototype walkthrough, user flow, outcome, proposed next testing, and original resources. Existing project colors, Meta role stars, gallery icons, and transparency notices remain in place.
+
+The content distinguishes confirmed project outcomes from proposed testing. No participant counts, quotes, usability scores, or shipped-product impact have been invented. Update the `caseStudies` object and `renderCaseStudy` in `app.js` when adding verified research or results. Project visuals are reused from the current page.
+
 ## Projects
 
 | Project | Context | Date |
