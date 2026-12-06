@@ -8,13 +8,13 @@ A portfolio of UX/UI design, human-centered computing, and community leadership,
 
 | Order | Project | Context | Timeline | Placement |
 | --- | --- | --- | --- | --- |
-| 01 | Community Climb | Twitch Design Challenge winner | September–October 2026 | Featured and All Work |
-| 02 | Where Plans Go to Die? | Meta Design Challenge | August–September 2026 | Featured and All Work |
-| 03 | PlayStation Connections | Sony PlayStation Connected by Play challenge | November–December 2026 | Featured and All Work |
-| 04 | Unity Hub | Indiana University campus app prototype | August–November 2024 | All Work |
-| 05 | Accenture North America | Product Design Job Simulation through Forage | December 2024 | All Work |
+| 01 | PlayStation Connections | Sony PlayStation Connected by Play challenge | November–December 2026 | Featured and All Work |
+| 02 | Community Climb | Twitch Design Challenge winner | September–October 2026 | Featured and All Work |
+| 03 | Where Plans Go to Die? | Meta Design Challenge | August–September 2026 | Featured and All Work |
+| 04 | Accenture North America | Product Design Job Simulation through Forage | December 2024 | All Work |
+| 05 | Unity Hub | Indiana University campus app prototype | August–November 2024 | All Work |
 
-The cork board and featured folders contain Twitch, Meta, and PlayStation in that order. Unity Hub remains accessible in All Work with its full case study and screen viewer.
+All Work is sorted by the latest project date, newest first. The cork board and featured folders retain Twitch, Meta, and PlayStation in that order. Case-study headings show context and dates without order numbers, because featured placement and chronological gallery order differ. Unity Hub remains accessible in All Work with its full case study and screen viewer.
 
 ## Roles and focus
 
@@ -28,7 +28,7 @@ The cork board and featured folders contain Twitch, Meta, and PlayStation in tha
 
 - **Cork board:** textured cork, wooden frame, and pastel notes with star, heart, and controller thumbtacks. Desktop visitors can drag notes or click to open a case study. Touch visitors can scroll naturally and tap notes. On narrow screens, the notes stack vertically.
 - **Featured work:** three scroll-stacking folders with a persistent tab row and Read Case Study buttons. Narrow screens use normal vertical scrolling.
-- **All Work:** five projects in the order above; two columns on desktop and one on phones.
+- **All Work:** five projects sorted newest first, in the order above; two columns on desktop and one on phones.
 - **Case studies:** Twitch, Meta, PlayStation, and Unity Hub share challenge, contribution, design walkthrough, user flow, outcome, proposed testing, and resource sections. PlayStation also includes a research-findings section.
 - **Original-screen viewer:** enlarged images, zoom, fit-to-screen, previous/next buttons, Left/Right navigation, Escape to close, and focus return. The case study stays open when the image viewer closes.
 - **Skills carousel:** computer skills, coding skills, and certificates; manual swipe, button, and keyboard navigation.
@@ -41,7 +41,7 @@ The cork board and featured folders contain Twitch, Meta, and PlayStation in tha
 | --- | --- | --- | --- |
 | Twitch | Blue `#d6e9fb` | `#34537d` | Star |
 | Meta | Pink `#f8dcdf` | `#7b455e` | Heart |
-| PlayStation | Blue `#dfe8ff` | `#234a8c` | Controller |
+| PlayStation | Sage green `#dcebd6` | `#355d42` | Controller |
 | Unity Hub | Lavender `#e1d8f4` | `#50336f` | Not featured on the cork board |
 
 Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.

@@ -558,8 +558,8 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 @media(max-width:600px){.case-pdf-meta .case-pdf-phones{grid-template-columns:1fr;max-width:280px}}
 
 /* PlayStation Connections extends the project gallery and case-study system. */
-#detail[data-project="sony"]{--description-bg:#dfe8ff;--description-accent:#234a8c;background:var(--description-bg);border-color:var(--description-accent)}
-.project-dialog-icon.icon-sony{background:#dfe8ff;color:#234a8c}
+#detail[data-project="sony"]{--description-bg:#dcebd6;--description-accent:#355d42;background:var(--description-bg);border-color:var(--description-accent)}
+.project-dialog-icon.icon-sony{background:#dcebd6;color:#355d42}
 .work-card-preview .project-visual.sony-showcase{display:flex;flex-direction:column;justify-content:center;gap:0;padding:0;background:#11192d}
 .sony-showcase>img{display:block;width:100%;height:auto;min-height:0;object-fit:contain}
 .work-card-preview .sony-showcase figcaption{position:static;padding:22px;text-align:center;color:#f4f7ff;background:#152549;font-size:13px;line-height:1.7}
@@ -572,8 +572,17 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 @media(max-width:600px){.case-pdf-sony .case-pdf-phones{grid-template-columns:1fr;max-width:none}.case-pdf-sony .case-pdf-phones button:first-child{grid-column:auto}}
 
 /* PlayStation is the third featured folder and pinned project. */
-.idea-sony{background-color:#dfe8ff;color:#234a8c}
-.folder-stack>.folder-three{--folder:#dfe8ff}
-.folder-nav-3[aria-pressed="true"]{background:#dfe8ff}
+.idea-sony{background-color:#dcebd6;color:#355d42}
+.folder-stack>.folder-three{--folder:#dcebd6}
+.folder-nav-3[aria-pressed="true"]{background:#dcebd6}
 .folder-stack>.folder .project-visual.sony-showcase{display:flex;flex-direction:column;justify-content:center;gap:0;padding:0;background:#11192d;overflow:hidden}
 .folder-stack>.folder .sony-showcase figcaption{position:static;padding:22px;text-align:center;color:#f4f7ff;background:#152549;font-size:13px;line-height:1.7}
+
+/* Distinct featured palettes: Twitch blue, Meta pink, PlayStation sage. */
+.idea-sony{background-color:#dcebd6;color:#355d42}
+.folder-stack>.folder-three{--folder:#dcebd6}
+.folder-nav-3[aria-pressed="true"]{background:#dcebd6}
+#detail[data-project="sony"]{--description-bg:#dcebd6;--description-accent:#355d42}
+.project-dialog-icon.icon-sony{background:#dcebd6;color:#355d42}
+.work-card-preview .sony-showcase figcaption,.folder-stack>.folder .sony-showcase figcaption{background:#193b2d;color:#f0faec}
+.case-pdf-sony{background:#193b2d;border-color:#6b9573}
