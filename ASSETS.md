@@ -22,17 +22,7 @@ All photos, prototype images, and PDFs referenced by the portfolio are committed
 | Unity Hub | [Presentation](Thesis%20defense%20(1).pdf) |
 | Resume | [Current resume](ryanna-jelks-resume.pdf) |
 
-The PlayStation presentation parts preserve all 59 slides. The project brief is archived below in five parts because the original PDF exceeds the connector upload limit. All 20 brief pages are included; visible page rendering was compared with the supplied original.
-
-## PlayStation project brief
-
-| PDF part | Original pages |
-| --- | --- |
-| [playstation-project-brief-part-1.pdf](source-documents/playstation-project-brief-part-1.pdf) | 1–4 |
-| [playstation-project-brief-part-2.pdf](source-documents/playstation-project-brief-part-2.pdf) | 5–8 |
-| [playstation-project-brief-part-3.pdf](source-documents/playstation-project-brief-part-3.pdf) | 9–12 |
-| [playstation-project-brief-part-4.pdf](source-documents/playstation-project-brief-part-4.pdf) | 13–16 |
-| [playstation-project-brief-part-5.pdf](source-documents/playstation-project-brief-part-5.pdf) | 17–20 |
+The PlayStation presentation parts preserve all 59 slides.
 
 ## Inventory
 

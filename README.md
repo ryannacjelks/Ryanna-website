@@ -133,4 +133,4 @@ Prior live checks covered narrow reflow at approximately 340 CSS pixels and desk
 
 ## Asset archive
 
-See [ASSETS.md](ASSETS.md) for project photos, presentation and Figma PDFs, the archived PlayStation project brief, and the complete [asset inventory](assets-manifest.json). The brief is saved in five parts under `source-documents/`, covering original pages 1–20. All live-site image and PDF targets were checked against the repository tree.
+See [ASSETS.md](ASSETS.md) for project photos, presentation and Figma PDFs, and the complete [asset inventory](assets-manifest.json). All live-site image and PDF targets were checked against the repository tree.

@@ -1,7 +1,7 @@
 {
   "repository": "ryannacjelks/Ryanna-website",
   "reviewed_on": "2026-12-06",
-  "description": "Portfolio image and PDF inventory. Git blob SHAs identify the saved file contents. The PlayStation presentation and brief are split into PDF parts to fit connector upload limits.",
+  "description": "Portfolio image and PDF inventory. Git blob SHAs identify the saved file contents. The PlayStation presentation is split into PDF parts to fit connector upload limits.",
   "assets": [
     {
       "path": "community-climb-figma.pdf",
@@ -237,51 +237,6 @@
       "path": "ryanna-jelks-resume.pdf",
       "bytes": 175784,
       "git_blob_sha": "da878376b76ac299e56e7216e30afe9607b44f4f"
-    },
-    {
-      "path": "source-documents/playstation-project-brief-part-1.pdf",
-      "bytes": 11650519,
-      "git_blob_sha": "a9565625517692071f9f324ec1b3d520315b46f1",
-      "source_pages": [
-        1,
-        4
-      ]
-    },
-    {
-      "path": "source-documents/playstation-project-brief-part-2.pdf",
-      "bytes": 10944341,
-      "git_blob_sha": "3322b6f6319b9c679d1a8a19ead56ba908390768",
-      "source_pages": [
-        5,
-        8
-      ]
-    },
-    {
-      "path": "source-documents/playstation-project-brief-part-3.pdf",
-      "bytes": 10518419,
-      "git_blob_sha": "09ab23702f25712afd60a521b7b46fe0bb5b4dad",
-      "source_pages": [
-        9,
-        12
-      ]
-    },
-    {
-      "path": "source-documents/playstation-project-brief-part-4.pdf",
-      "bytes": 11015177,
-      "git_blob_sha": "46e03189dfa0e3489f7dcfdadc636f86b622ec30",
-      "source_pages": [
-        13,
-        16
-      ]
-    },
-    {
-      "path": "source-documents/playstation-project-brief-part-5.pdf",
-      "bytes": 4989577,
-      "git_blob_sha": "ee42e5b61ff430c2fc8939323de713852a5c0119",
-      "source_pages": [
-        17,
-        20
-      ]
     },
     {
       "path": "Thesis defense (1).pdf",
