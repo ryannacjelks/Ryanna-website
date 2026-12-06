@@ -39,12 +39,13 @@ All Work is sorted by the latest project date, newest first. The cork board and 
 
 | Project | Background | Accent | Cork-board thumbtack |
 | --- | --- | --- | --- |
-| Twitch | Purple `#e6d6ff` | `#6425a2` | Star |
+| Twitch | Deep purple `#5a2094` | Light purple `#ebd9ff` | Star |
 | Meta | Messenger blue `#d7edff` | `#075c9e` | Heart |
 | PlayStation | Deep blue `#102d65` | Light blue `#bdd7ff` | Controller |
 | Unity Hub | Lavender `#e1d8f4` | `#50336f` | Not featured on the cork board |
+| Accenture | Amber `#fff0cf` | `#744808` | Not featured on the cork board |
 
-Project palettes follow the project identity: Twitch purple, Messenger blue for Meta, and deep PlayStation blue. The cork-board notes, thumbtacks, folders, active tabs, and description backgrounds use these palettes. PlayStation uses light text and contrasting controls on its dark surfaces. Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
+Project palettes follow the project identity: Twitch purple, Messenger blue for Meta, and deep PlayStation blue. The cork-board notes, thumbtacks, folders, active tabs, and description backgrounds use these palettes. PlayStation uses light text and contrasting controls on its dark surfaces. All Work cards and their captions use the same palette as the corresponding featured note, folder, and case study. All five project backgrounds are distinct: deep purple, light blue, deep blue, lavender, and amber. Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
 
 ## Visual sources and transparency
 
