@@ -39,12 +39,12 @@ All Work is sorted by the latest project date, newest first. The cork board and 
 
 | Project | Background | Accent | Cork-board thumbtack |
 | --- | --- | --- | --- |
-| Twitch | Blue `#d6e9fb` | `#34537d` | Star |
-| Meta | Pink `#f8dcdf` | `#7b455e` | Heart |
-| PlayStation | Sage green `#dcebd6` | `#355d42` | Controller |
+| Twitch | Purple `#e6d6ff` | `#6425a2` | Star |
+| Meta | Messenger blue `#d7edff` | `#075c9e` | Heart |
+| PlayStation | Deep blue `#102d65` | Light blue `#bdd7ff` | Controller |
 | Unity Hub | Lavender `#e1d8f4` | `#50336f` | Not featured on the cork board |
 
-Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
+Project palettes follow the project identity: Twitch purple, Messenger blue for Meta, and deep PlayStation blue. The cork-board notes, thumbtacks, folders, active tabs, and description backgrounds use these palettes. PlayStation uses light text and contrasting controls on its dark surfaces. Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
 
 ## Visual sources and transparency
 

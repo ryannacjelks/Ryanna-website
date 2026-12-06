@@ -586,3 +586,51 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .project-dialog-icon.icon-sony{background:#dcebd6;color:#355d42}
 .work-card-preview .sony-showcase figcaption,.folder-stack>.folder .sony-showcase figcaption{background:#193b2d;color:#f0faec}
 .case-pdf-sony{background:#193b2d;border-color:#6b9573}
+
+/* Project-led palettes: Twitch purple, Messenger blue, PlayStation deep blue. */
+.idea-twitch{background-color:#e6d6ff;color:#6425a2}
+.idea-meta{background-color:#d7edff;color:#075c9e}
+.idea-sony{background-color:#102d65;color:#f3f7ff}
+.folder-stack>.folder-one{--folder:#e6d6ff}
+.folder-stack>.folder-two{--folder:#d7edff}
+.folder-stack>.folder-three{--folder:#102d65;color:#f3f7ff}
+.folder-nav-1[aria-pressed="true"]{background:#e6d6ff;color:#6425a2}
+.folder-nav-2[aria-pressed="true"]{background:#d7edff;color:#075c9e}
+.folder-nav-3[aria-pressed="true"]{background:#102d65;color:#f3f7ff}
+#detail[data-project="twitch"]{--description-bg:#e6d6ff;--description-accent:#6425a2}
+#detail[data-project="meta"]{--description-bg:#d7edff;--description-accent:#075c9e}
+#detail[data-project="sony"]{--description-bg:#102d65;--description-accent:#bdd7ff}
+.pin-twitch svg>path:first-child{fill:#a969ef;stroke:#6425a2}
+.pin-twitch svg>path:nth-child(2){fill:#f1e5ff}
+.pin-meta svg>path:first-child{fill:#68b6f5;stroke:#075c9e}
+.pin-sony svg>circle:first-child{fill:#2e61ba;stroke:#d7e8ff}
+.pin-sony svg>path:first-of-type{fill:#f3f7ff;stroke:#173f80}
+.idea-sony .idea-card-footer{border-color:#bed5ff66}
+.folder-stack>.folder-three .folder-category,
+.folder-stack>.folder-three .folder-date,
+.folder-stack>.folder-three .folder-facts dt,
+.folder-stack>.folder-three .folder-facts dd,
+.folder-stack>.folder-three .folder-highlights,
+.folder-stack>.folder-three .folder-description{color:#edf4ff}
+.folder-stack>.folder-three .folder-header{border-color:#bcd5ff66}
+.folder-stack>.folder-three .folder-open{background:#f3f7ff;color:#17345f;border-color:#bdd7ff}
+.folder-stack>.folder-three .folder-open:focus-visible{outline-color:#fff}
+#detail[data-project="sony"] .meta,
+#detail[data-project="sony"] h2,
+#detail[data-project="sony"] h3,
+#detail[data-project="sony"] h4,
+#detail[data-project="sony"] p,
+#detail[data-project="sony"] li,
+#detail[data-project="sony"] dd{color:#f3f7ff}
+#detail[data-project="sony"] .case-facts{border-color:#bdd7ff66}
+#detail[data-project="sony"] .case-outcome,
+#detail[data-project="sony"] .case-flow li{background:#193f7a;border-color:#bdd7ff66}
+#detail[data-project="sony"] .screen-thumb{background:#eff5ff;color:#17345f}
+#detail[data-project="sony"] #close{color:#f3f7ff;border-color:#bdd7ff}
+#detail[data-project="sony"] .disclosure{border-color:#bdd7ff66}
+#detail[data-project="sony"] a:focus-visible,
+#detail[data-project="sony"] button:focus-visible{outline-color:#f3f7ff}
+#detail[data-project="sony"] .project-dialog-icon{background:#e5efff;color:#173f80}
+.case-pdf-sony{background:#0a204b;border-color:#6e9add}
+.work-card-preview .sony-showcase figcaption,
+.folder-stack>.folder .sony-showcase figcaption{background:#102d65;color:#f3f7ff}
