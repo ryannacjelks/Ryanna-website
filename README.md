@@ -28,7 +28,7 @@ The content distinguishes confirmed project outcomes from proposed testing. No p
 
 | Project | Context | Date |
 | --- | --- | --- |
-| PlayStation Connections | Sony PlayStation Connected by Play challenge; Crowns, Familiar Faces, and Rings | December 2026 |
+| PlayStation Connections | Sony PlayStation Connected by Play challenge; Crowns, Familiar Faces, and Rings | November–December 2026 |
 | Community Climb | Twitch Design Challenge winner; mobile Hype Train experience | September–October 2026 |
 | Where Plans Go to Die? | Meta Design Challenge; event planning and individual RSVPs in messaging | August–September 2026 |
 | Unity Hub | Inclusive campus app prototype for Indiana University | August–November 2024 |
