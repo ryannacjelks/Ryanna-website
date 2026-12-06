@@ -541,3 +541,12 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .screen-viewport img{display:block;height:auto;margin:0 auto;object-fit:contain}
 .screen-viewport:focus-visible{outline:3px solid #785a85;outline-offset:3px}
 @media(max-width:600px){.screen-grid{grid-template-columns:1fr}.screen-thumb{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:8px 16px}.screen-thumb img{grid-row:span 2;height:160px;margin:0}.screen-thumb small{align-self:start}.screen-viewer-controls{gap:6px}.screen-viewer-controls button,.screen-viewer-controls a{padding:8px 10px}dialog.screen-viewer{padding:12px}.screen-viewport{padding:10px}}
+
+/* The Twitch case study presents original PDF-rendered interfaces. */
+.case-pdf-preview{margin:32px 0 12px;padding:22px;border:1px solid #8ba9c8;border-radius:12px;background:#142033;color:#fff}
+.case-pdf-phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.case-pdf-phones button{min-width:0;padding:0;background:transparent;color:white;border:0;text-align:center}
+.case-pdf-phones img{display:block;width:100%;height:auto;border-radius:16px}
+.case-pdf-phones span{display:block;font-size:14px;line-height:1.5;margin-top:12px}
+.case-pdf-preview figcaption{font:13px/1.7 monospace;text-align:center;margin-top:20px}
+@media(max-width:600px){.case-pdf-preview{padding:18px}.case-pdf-phones{grid-template-columns:1fr;gap:24px;max-width:280px;margin:auto}}
