@@ -39,13 +39,13 @@ All Work is sorted by the latest project date, newest first. The cork board and 
 
 | Project | Background | Accent | Cork-board thumbtack |
 | --- | --- | --- | --- |
-| Twitch | Royal violet `#6f2da8` | `#ead5ff` | Star |
+| Twitch | Amethyst `#9966cc` | `#160b20` | Star |
 | Meta | Ice blue `#e0f4ff` | `#075c9e` | Heart |
 | PlayStation | Sapphire `#0f52ba` | `#d7e9ff` | Controller |
-| Unity Hub | Periwinkle `#c5c9ff` | `#414982` | Not featured on the cork board |
-| Accenture | Lavender `#e6dcf5` | `#654775` | Not featured on the cork board |
+| Unity Hub | Soft violet `#d7c7ef` | `#674681` | Not featured on the cork board |
+| Accenture | Dusty mauve `#c5a0b5` | `#563449` | Not featured on the cork board |
 
-The requested project palettes are Twitch royal violet, Meta ice blue, PlayStation sapphire, Unity Hub periwinkle, and Accenture lavender. The cork-board notes, thumbtacks, folders, active tabs, and description backgrounds use these palettes. PlayStation uses light text and contrasting controls on its dark surfaces. All Work cards and their captions use the same palette as the corresponding featured note, folder, and case study. All five project backgrounds are distinct: royal violet, ice blue, sapphire, periwinkle, and lavender. Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
+The requested project palettes are Twitch amethyst, Meta ice blue, PlayStation sapphire, Unity Hub soft violet, and Accenture dusty mauve. The cork-board notes, thumbtacks, folders, active tabs, and description backgrounds use these palettes. PlayStation uses light text and contrasting controls on its dark surfaces. All Work cards and their captions use the same palette as the corresponding featured note, folder, and case study. All five project backgrounds are distinct: amethyst, ice blue, sapphire, soft violet, and dusty mauve. Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
 
 ## Visual sources and transparency
 
