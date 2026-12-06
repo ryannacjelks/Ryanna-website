@@ -682,3 +682,23 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .contact h2>.contact-orbit{width:1.12em;height:1.12em;top:-.05em;right:3%;color:#93659f}
 .contact-orbit svg{display:block;width:100%;height:100%;overflow:visible}
 @media(max-width:600px){.contact h2>.contact-orbit{width:1em;height:1em;right:0;top:-.2em}}
+
+/* Requested project colors, shared by every project surface. */
+.idea-twitch,#folder-twitch,.folder-nav-1,#detail[data-project="twitch"],.work-card-open[data-project="twitch"]{--project-bg:#6f2da8;--project-ink:#fff8ff;--project-accent:#ead5ff}
+.idea-meta,#folder-meta,.folder-nav-2,#detail[data-project="meta"],.work-card-open[data-project="meta"]{--project-bg:#e0f4ff;--project-ink:#173e63;--project-accent:#075c9e}
+.idea-sony,#folder-sony,.folder-nav-3,#detail[data-project="sony"],.work-card-open[data-project="sony"]{--project-bg:#0f52ba;--project-ink:#f3f7ff;--project-accent:#d7e9ff}
+#detail[data-project="unity"],.work-card-open[data-project="unity"]{--project-bg:#c5c9ff;--project-ink:#303763;--project-accent:#414982}
+#detail[data-project="accenture"],.work-card-open[data-project="accenture"]{--project-bg:#e6dcf5;--project-ink:#483252;--project-accent:#654775}
+
+.pin-twitch svg>path:first-child{fill:#9d6adb;stroke:#6f2da8}
+.pin-meta svg>path:first-child{fill:#a6dfff;stroke:#075c9e}
+.pin-sony svg>circle:first-child{fill:#0f52ba;stroke:#d7e9ff}
+.folder-stack>.folder-three .sony-showcase figcaption{background:#0f52ba}
+.case-pdf-sony{background:#103b78;border-color:#a8cdff}
+#detail[data-project="sony"] :is(.case-outcome,.case-flow li){background:#154899}
+#detail[data-project="twitch"] :is(.case-outcome,.case-flow li){background:#56207f}
+.work-card-open[data-project="accenture"] .visual-accenture{background:var(--project-bg)}
+.work-card-open[data-project="accenture"] .iteration-art{background:#faf6ff;border-color:#a88bbd}
+.work-card-open[data-project="accenture"] .iteration-screens>div{background:#e9ddf5;border-color:#baa2ca}
+.work-card-open[data-project="accenture"] .iteration-screens b{background:#654775;color:#fff}
+.work-card-open[data-project="accenture"] .iteration-screens i{background:#bca4cf}
