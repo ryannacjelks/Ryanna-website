@@ -321,7 +321,7 @@ dialog .project-dialog-heading h2{padding:0;margin:0;clear:none;font-size:clamp(
 .idea-card{--card-angle:0deg;position:absolute;display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;text-align:left;width:43%;height:39%;padding:19px;border:1px solid #6a537b40;border-radius:16px;box-shadow:0 9px 0 #6750780b,0 17px 25px #5e467315;transform:rotate(var(--card-angle));cursor:grab;touch-action:none;user-select:none;will-change:translate;transition:box-shadow .2s,border-color .2s;animation:idea-turn 7s ease-in-out infinite}
 .idea-twitch{--card-angle:-7deg;left:5%;top:11%;background:#d6c7f6;color:#50336f;z-index:1}
 .idea-meta{--card-angle:6deg;left:51%;top:15%;background:#cbdff8;color:#34537d;z-index:2;animation-delay:-2.7s}
-.idea-unity{--card-angle:-2deg;left:28%;top:55%;background:#f5d5d8;color:#7b455e;z-index:3;animation-delay:-4.3s}
+.idea-sony{--card-angle:-2deg;left:28%;top:55%;background:#f5d5d8;color:#7b455e;z-index:3;animation-delay:-4.3s}
 .idea-card:hover,.idea-card:focus-visible{border-color:currentColor;box-shadow:0 12px 0 #67507809,0 20px 35px #5e467326;animation-play-state:paused}
 .idea-card:focus-visible{outline:3px solid #785a85;outline-offset:5px}
 .idea-card.is-dragging{cursor:grabbing;animation:none;transform:rotate(0deg);box-shadow:0 24px 38px #5e467333}
@@ -336,7 +336,7 @@ body.paused .idea-card{animation-play-state:paused}
 @keyframes idea-turn{0%,100%{transform:rotate(var(--card-angle))}50%{transform:rotate(calc(var(--card-angle) + 1.3deg))}}
 @media(min-width:1600px){.idea-board{right:7%;width:52%}}
 @media(max-width:1000px){.idea-hero{height:1020px;min-height:1020px;max-height:none}.idea-hero .hero-caption{top:7%;max-width:85%}.idea-board{top:39%;left:50%;right:auto;transform:translateX(-50%);width:80%;height:510px;max-width:670px}.idea-card strong{font-size:32px}.idea-board .board-heading{font-size:9px}}
-@media(max-width:600px){.idea-hero{height:940px;min-height:940px}.idea-hero .hero-caption{top:7%;left:6%;max-width:88%}.idea-board{top:40%;width:91%;height:470px;border-radius:24px}.idea-card{padding:15px;width:44%;height:38%;border-radius:12px}.idea-twitch{left:4%;top:12%}.idea-meta{left:51%;top:17%}.idea-unity{left:28%;top:56%}.idea-card strong{font-size:27px}.idea-symbol{width:44px;height:34px;right:11px;top:39px;opacity:.28}.idea-card-meta{font-size:6px;letter-spacing:.2px}.idea-card-footer{font-size:7px;padding-top:8px}.board-heading{left:18px;right:18px}.board-instruction{font-size:7px;letter-spacing:.1px}}
+@media(max-width:600px){.idea-hero{height:940px;min-height:940px}.idea-hero .hero-caption{top:7%;left:6%;max-width:88%}.idea-board{top:40%;width:91%;height:470px;border-radius:24px}.idea-card{padding:15px;width:44%;height:38%;border-radius:12px}.idea-twitch{left:4%;top:12%}.idea-meta{left:51%;top:17%}.idea-sony{left:28%;top:56%}.idea-card strong{font-size:27px}.idea-symbol{width:44px;height:34px;right:11px;top:39px;opacity:.28}.idea-card-meta{font-size:6px;letter-spacing:.2px}.idea-card-footer{font-size:7px;padding-top:8px}.board-heading{left:18px;right:18px}.board-instruction{font-size:7px;letter-spacing:.1px}}
 @media(prefers-reduced-motion:reduce){.idea-card{animation:none!important}}
 @media print{.idea-board{display:none!important}.idea-hero{height:auto;min-height:0}.idea-hero .hero-caption{position:static;max-width:none}}
 
@@ -348,7 +348,7 @@ body.paused .idea-card{animation-play-state:paused}
 .idea-card{padding-top:30px;border:1px solid #795f4c30;border-radius:4px 4px 9px 4px;box-shadow:1px 5px 8px #5e3c2433;animation:none;background-image:linear-gradient(110deg,#ffffff22,transparent 70%)}
 .idea-twitch{background-color:#e5d6fa;color:#50336f}
 .idea-meta{background-color:#d5e6fa;color:#34537d}
-.idea-unity{background-color:#f9dfe3;color:#7b455e}
+.idea-sony{background-color:#f9dfe3;color:#7b455e}
 .idea-card:hover,.idea-card:focus-visible{box-shadow:1px 7px 12px #5e3c2440}
 .idea-card.is-dragging{box-shadow:4px 22px 26px #5e3c2445;transform:rotate(0deg)}
 .board-pin{position:absolute;top:-17px;left:50%;width:38px;height:42px;transform:translateX(-50%) rotate(8deg);z-index:1;pointer-events:none}
@@ -363,7 +363,7 @@ body.paused .idea-card{animation-play-state:paused}
 /* Project notes use the same palette as their featured folders. */
 .idea-twitch{background-color:#d6e9fb;color:#34537d}
 .idea-meta{background-color:#f8dcdf;color:#7b455e}
-.idea-unity{background-color:#e1d8f4;color:#50336f}
+.idea-sony{background-color:#e1d8f4;color:#50336f}
 .pin-twitch svg>path:first-child{fill:#86b9e5;stroke:#4e7ca6}
 .pin-twitch svg>path:nth-child(2){fill:#d6e9fb}
 .pin-unity svg>g{fill:#b6a0df;stroke:#8065ab}
@@ -382,13 +382,13 @@ body.paused .idea-card{animation-play-state:paused}
 
 /* Place the personal motto along the bottom of the cork board. */
 .board-motto{position:absolute;left:18px;bottom:15px;max-width:45%;font:7px/1.6 monospace;letter-spacing:.6px;color:#5b3d26;pointer-events:none}
-@media(max-width:600px){.board-motto{left:14px;bottom:37px;max-width:calc(100% - 28px);font-size:6px;letter-spacing:.3px}.idea-board .idea-unity{top:52%;height:34%}}
+@media(max-width:600px){.board-motto{left:14px;bottom:37px;max-width:calc(100% - 28px);font-size:6px;letter-spacing:.3px}.idea-board .idea-sony{top:52%;height:34%}}
 
 /* Center the motto underneath the board, outside the cork surface. */
 .idea-hero>.board-motto{position:absolute;left:auto;right:4%;top:calc(16% + 565px);bottom:auto;width:55%;max-width:750px;text-align:center;color:#786487;font:8px/1.6 monospace;letter-spacing:1px}
 @media(min-width:1600px){.idea-hero>.board-motto{right:7%;width:52%}}
 @media(max-width:1000px){.idea-hero>.board-motto{left:50%;right:auto;transform:translateX(-50%);top:calc(39% + 525px);width:80%;max-width:670px}}
-@media(max-width:600px){.idea-hero>.board-motto{top:calc(40% + 485px);width:91%;max-width:none;font-size:7px;letter-spacing:.7px}.idea-board .idea-unity{top:56%;height:38%}}
+@media(max-width:600px){.idea-hero>.board-motto{top:calc(40% + 485px);width:91%;max-width:none;font-size:7px;letter-spacing:.7px}.idea-board .idea-sony{top:56%;height:38%}}
 @media print{.idea-hero>.board-motto{display:none}}
 
 /* Responsive access: readable labels, generous controls, and natural page reflow. */
@@ -570,3 +570,10 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .case-pdf-sony .case-pdf-phones button:first-child{grid-column:1/-1}
 .case-pdf-sony .case-pdf-phones img{max-height:420px;object-fit:contain;border-radius:6px}
 @media(max-width:600px){.case-pdf-sony .case-pdf-phones{grid-template-columns:1fr;max-width:none}.case-pdf-sony .case-pdf-phones button:first-child{grid-column:auto}}
+
+/* PlayStation is the third featured folder and pinned project. */
+.idea-sony{background-color:#dfe8ff;color:#234a8c}
+.folder-stack>.folder-three{--folder:#dfe8ff}
+.folder-nav-3[aria-pressed="true"]{background:#dfe8ff}
+.folder-stack>.folder .project-visual.sony-showcase{display:flex;flex-direction:column;justify-content:center;gap:0;padding:0;background:#11192d;overflow:hidden}
+.folder-stack>.folder .sony-showcase figcaption{position:static;padding:22px;text-align:center;color:#f4f7ff;background:#152549;font-size:13px;line-height:1.7}
