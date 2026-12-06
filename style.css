@@ -673,3 +673,7 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .work-card-open[data-project="accenture"] .iteration-art{background:#fffaf0;border-color:#b58b43}
 .work-card-open[data-project="accenture"] .iteration-screens>div{background:#f8e3b5;border-color:#c09b5c}
 .work-card-open[data-project="accenture"] .iteration-screens b{background:#744808}
+
+/* Stable green contact symbol, independent of platform emoji fonts. */
+.contact h2>.contact-spark{color:#7caf3e}
+.contact-spark svg{display:block;width:1em;height:1em;overflow:visible}
