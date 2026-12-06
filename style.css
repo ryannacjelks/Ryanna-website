@@ -550,3 +550,9 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .case-pdf-phones span{display:block;font-size:14px;line-height:1.5;margin-top:12px}
 .case-pdf-preview figcaption{font:13px/1.7 monospace;text-align:center;margin-top:20px}
 @media(max-width:600px){.case-pdf-preview{padding:18px}.case-pdf-phones{grid-template-columns:1fr;gap:24px;max-width:280px;margin:auto}}
+
+/* Four original Meta screens retain the established event-planning sequence. */
+.case-pdf-meta{background:#251c2d;border-color:#b784a1}
+.case-pdf-meta .case-pdf-phones{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:800px){.case-pdf-meta .case-pdf-phones{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}}
+@media(max-width:600px){.case-pdf-meta .case-pdf-phones{grid-template-columns:1fr;max-width:280px}}
