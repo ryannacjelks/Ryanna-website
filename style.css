@@ -514,3 +514,12 @@ dialog.has-case-study{width:min(960px,calc(100% - 24px));padding:clamp(20px,4vw,
  .has-case-study .meta{font-size:12px}
  .case-outcome{padding:18px}
 }
+
+/* Clear project purpose directly beneath each title. */
+.project-subtitle{font:400 16px/1.6 Arial,sans-serif;letter-spacing:0;color:#51435e;margin:10px 0 0;max-width:48ch;text-transform:none}
+.folder-stack>.folder .folder-heading>.project-subtitle{font:400 16px/1.6 Arial,sans-serif;margin:12px 0 0}
+.work-card-title{min-width:0}
+.work-card-title .project-subtitle{font-size:16px;line-height:1.6;margin-top:8px}
+.work-card-caption{align-items:flex-start}
+.work-card-caption>span{padding-top:7px}
+.case-study .case-subtitle{max-width:42ch}
