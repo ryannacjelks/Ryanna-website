@@ -1,0 +1,292 @@
+{
+  "repository": "ryannacjelks/Ryanna-website",
+  "reviewed_on": "2026-12-06",
+  "description": "Portfolio image and PDF inventory. Git blob SHAs identify the saved file contents. The PlayStation presentation and brief are split into PDF parts to fit connector upload limits.",
+  "assets": [
+    {
+      "path": "community-climb-figma.pdf",
+      "bytes": 7993696,
+      "git_blob_sha": "112a261423973a3e07a52dcfec0f01ba432b062d"
+    },
+    {
+      "path": "images/meta-event-planning.webp",
+      "bytes": 141344,
+      "git_blob_sha": "b941e920533788ee6f27257d4ff4aca174c21c08"
+    },
+    {
+      "path": "images/meta-figma-ask-individuals.webp",
+      "bytes": 106860,
+      "git_blob_sha": "ed52c41cb60b4b2e02edcaa2a0aded3bbda9370c"
+    },
+    {
+      "path": "images/meta-figma-create-event.webp",
+      "bytes": 34968,
+      "git_blob_sha": "e63ee8276bbc47e9e2ec688653bc61993ed7180a"
+    },
+    {
+      "path": "images/meta-figma-group-chat.webp",
+      "bytes": 118606,
+      "git_blob_sha": "c33ad54c10c214b1df852036c5980841a74fb7a5"
+    },
+    {
+      "path": "images/meta-figma-rsvps.webp",
+      "bytes": 151664,
+      "git_blob_sha": "6148667af41324c245c81077e93ad68e43f7b5d8"
+    },
+    {
+      "path": "images/ryanna-jelks-portrait.jpg",
+      "bytes": 250776,
+      "git_blob_sha": "a76b64b1d821591f2ff77ed6cf6ecf832736bf2a"
+    },
+    {
+      "path": "images/sony-crowns-updated.png",
+      "bytes": 926517,
+      "git_blob_sha": "49bd1e378f12cc83f01f00e62248fdeaea94f37c"
+    },
+    {
+      "path": "images/sony-crowns.webp",
+      "bytes": 241148,
+      "git_blob_sha": "eac2b4ae71d9063db4f8e8744a19556e449d1075"
+    },
+    {
+      "path": "images/sony-familiar-faces-updated.png",
+      "bytes": 1357915,
+      "git_blob_sha": "faae1c0d960dcc4db54ec66805c8ff769918b3c2"
+    },
+    {
+      "path": "images/sony-familiar-faces.webp",
+      "bytes": 310634,
+      "git_blob_sha": "0d97a3e291d2d1395073688387e3ffab4a43ea51"
+    },
+    {
+      "path": "images/sony-rings-updated.png",
+      "bytes": 1237245,
+      "git_blob_sha": "3dc2a832d0fc132e665f49e13c5f52c63338108b"
+    },
+    {
+      "path": "images/sony-rings.webp",
+      "bytes": 189114,
+      "git_blob_sha": "78c4d16d5b51fe319fa4d6d265b555cde8701d06"
+    },
+    {
+      "path": "images/twitch-community-climb.webp",
+      "bytes": 134782,
+      "git_blob_sha": "b2a51e57855aaca4b0d854238852c09c117075af"
+    },
+    {
+      "path": "images/twitch-figma-carry-over.webp",
+      "bytes": 30128,
+      "git_blob_sha": "d88aa7a359188ed017803187e8ff0c6903936d2b"
+    },
+    {
+      "path": "images/twitch-figma-challenge.webp",
+      "bytes": 72448,
+      "git_blob_sha": "0228f421ca2798053822496392d46fc271c2ffea"
+    },
+    {
+      "path": "images/twitch-figma-chat.webp",
+      "bytes": 73446,
+      "git_blob_sha": "dce93307b72f0fee680e5f1160cf6ca4d20998d6"
+    },
+    {
+      "path": "images/twitch-figma-creator.webp",
+      "bytes": 46538,
+      "git_blob_sha": "1c739a9e32d394e5e760bf6cc0129849427faa34"
+    },
+    {
+      "path": "images/twitch-figma-fan-art.webp",
+      "bytes": 47484,
+      "git_blob_sha": "8bebf21eb1ea6c5004faa8aac08561334587397c"
+    },
+    {
+      "path": "images/twitch-figma-live.webp",
+      "bytes": 76518,
+      "git_blob_sha": "46e19948ca0640b8c50bfa83ccce437f3004ef49"
+    },
+    {
+      "path": "images/twitch-figma-mystery.webp",
+      "bytes": 73510,
+      "git_blob_sha": "48fa23b77e0877251f79d16a88fdfc7bc8924079"
+    },
+    {
+      "path": "images/twitch-figma-next-climb.webp",
+      "bytes": 24434,
+      "git_blob_sha": "c52f310f5db9095b58543f4349418e58bac7b100"
+    },
+    {
+      "path": "images/twitch-figma-plan.webp",
+      "bytes": 67606,
+      "git_blob_sha": "8f3cc60255a4e50c3c615eaadaae7e1db982823e"
+    },
+    {
+      "path": "images/twitch-figma-preview-goals.webp",
+      "bytes": 85416,
+      "git_blob_sha": "9e5e32a89265dd0215d48521ca7b82ee949186f8"
+    },
+    {
+      "path": "images/twitch-figma-retained-rewards.webp",
+      "bytes": 71944,
+      "git_blob_sha": "ea3024a5e2e9fdf5837d93ff51e7e337b19a2052"
+    },
+    {
+      "path": "images/twitch-figma-streamer-controls.webp",
+      "bytes": 29564,
+      "git_blob_sha": "3ee5cb30c9afcbfd3d42bdb93c05a85927a07221"
+    },
+    {
+      "path": "images/twitch-figma-summit.webp",
+      "bytes": 81476,
+      "git_blob_sha": "ce2b39e762d9fa98e1e1a1c39396a34bf60d2cb7"
+    },
+    {
+      "path": "images/twitch-figma-support.webp",
+      "bytes": 46706,
+      "git_blob_sha": "92b8d566822405aeb51f183ff6e6aedcc014f226"
+    },
+    {
+      "path": "images/twitch-figma-time-out.webp",
+      "bytes": 62830,
+      "git_blob_sha": "863a2174e748a61fb11b4a4348da127a48e1ad6c"
+    },
+    {
+      "path": "images/twitch-figma-unlocked.webp",
+      "bytes": 74800,
+      "git_blob_sha": "3aad2df716029369360104d7b3fdfcd6fb4ba4e2"
+    },
+    {
+      "path": "images/twitch-figma-upcoming.webp",
+      "bytes": 76970,
+      "git_blob_sha": "64e241c838f78b7ad8f5645e5b62ee53eef96fac"
+    },
+    {
+      "path": "images/twitch-original-build-hype.png",
+      "bytes": 301164,
+      "git_blob_sha": "9735ca794573dd5ebe0741d94836c94913c7ab62"
+    },
+    {
+      "path": "images/twitch-original-climb-together.png",
+      "bytes": 301189,
+      "git_blob_sha": "a35e175c9879907b45552bf16da79d015d7ca7d2"
+    },
+    {
+      "path": "images/twitch-original-plan.png",
+      "bytes": 279914,
+      "git_blob_sha": "087c6d032cddaa175913e55ae95bd776865aad31"
+    },
+    {
+      "path": "images/twitch-original-recovery.png",
+      "bytes": 148240,
+      "git_blob_sha": "8f386d581482873d1036eeda71693f335d726f7a"
+    },
+    {
+      "path": "images/twitch-original-summit.png",
+      "bytes": 199375,
+      "git_blob_sha": "3213bca34b5efb5353977374ed59bfbfe25d825e"
+    },
+    {
+      "path": "images/unity-hub-discover.webp",
+      "bytes": 172958,
+      "git_blob_sha": "2bf34bfa023c7f00e759e61790b1eafc66e7fa9b"
+    },
+    {
+      "path": "images/unity-hub-home.webp",
+      "bytes": 62836,
+      "git_blob_sha": "08af361905e49ee4e32fbf886566460a16c1207d"
+    },
+    {
+      "path": "images/unity-hub-profile.webp",
+      "bytes": 190278,
+      "git_blob_sha": "811a4496cb9d9e0229b0ef4a5391eeea3a6478f1"
+    },
+    {
+      "path": "meta-figma-export.pdf",
+      "bytes": 12331819,
+      "git_blob_sha": "171393427e6b8c9f2a64c8df9bfa518e932723fb"
+    },
+    {
+      "path": "P1T5_Meta.pdf",
+      "bytes": 7984967,
+      "git_blob_sha": "949881f88287bff067d796e8cd9463fbec30380e"
+    },
+    {
+      "path": "P2T5_Twitch.pdf",
+      "bytes": 7437625,
+      "git_blob_sha": "f686b3714102f1d2108a35327e03db977b334593"
+    },
+    {
+      "path": "playstation-connections-figma.pdf",
+      "bytes": 4444917,
+      "git_blob_sha": "f7ceebfec2ba5aa426211da820f55bfaf8aea288"
+    },
+    {
+      "path": "playstation-presentation-appendix.pdf",
+      "bytes": 3855737,
+      "git_blob_sha": "3a1025f545dfdb15d6da07af8aeb599775e6a0a9"
+    },
+    {
+      "path": "playstation-presentation-part-1.pdf",
+      "bytes": 1878735,
+      "git_blob_sha": "3314a7bb55270c25cc8d2ba94cc352f7af504a7a"
+    },
+    {
+      "path": "playstation-presentation-part-2.pdf",
+      "bytes": 11822782,
+      "git_blob_sha": "ce7883a776198163b66325009c50ab345e3f943a"
+    },
+    {
+      "path": "ryanna-jelks-resume.pdf",
+      "bytes": 175784,
+      "git_blob_sha": "da878376b76ac299e56e7216e30afe9607b44f4f"
+    },
+    {
+      "path": "source-documents/playstation-project-brief-part-1.pdf",
+      "bytes": 11650519,
+      "git_blob_sha": "a9565625517692071f9f324ec1b3d520315b46f1",
+      "source_pages": [
+        1,
+        4
+      ]
+    },
+    {
+      "path": "source-documents/playstation-project-brief-part-2.pdf",
+      "bytes": 10944341,
+      "git_blob_sha": "3322b6f6319b9c679d1a8a19ead56ba908390768",
+      "source_pages": [
+        5,
+        8
+      ]
+    },
+    {
+      "path": "source-documents/playstation-project-brief-part-3.pdf",
+      "bytes": 10518419,
+      "git_blob_sha": "09ab23702f25712afd60a521b7b46fe0bb5b4dad",
+      "source_pages": [
+        9,
+        12
+      ]
+    },
+    {
+      "path": "source-documents/playstation-project-brief-part-4.pdf",
+      "bytes": 11015177,
+      "git_blob_sha": "46e03189dfa0e3489f7dcfdadc636f86b622ec30",
+      "source_pages": [
+        13,
+        16
+      ]
+    },
+    {
+      "path": "source-documents/playstation-project-brief-part-5.pdf",
+      "bytes": 4989577,
+      "git_blob_sha": "ee42e5b61ff430c2fc8939323de713852a5c0119",
+      "source_pages": [
+        17,
+        20
+      ]
+    },
+    {
+      "path": "Thesis defense (1).pdf",
+      "bytes": 6010178,
+      "git_blob_sha": "e068febc68cbd7e24c3daf2161905b788a0feec5"
+    }
+  ]
+}

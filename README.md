@@ -130,3 +130,7 @@ GitHub Pages deploys commits pushed to `main` through the **pages build and depl
 Check the deployment result, both pages, project order, case-study entry points, selected-image counts, zoom navigation, Escape and focus return, resource targets, resume links, email controls, and skills navigation.
 
 Prior live checks covered narrow reflow at approximately 340 CSS pixels and desktop layout at 1363 CSS pixels. These checks are not a full accessibility certification or a test on every physical device.
+
+## Asset archive
+
+See [ASSETS.md](ASSETS.md) for project photos, presentation and Figma PDFs, the archived PlayStation project brief, and the complete [asset inventory](assets-manifest.json). The brief is saved in five parts under `source-documents/`, covering original pages 1–20. All live-site image and PDF targets were checked against the repository tree.
