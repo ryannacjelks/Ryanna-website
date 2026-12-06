@@ -135,3 +135,7 @@ Prior live checks covered narrow reflow at approximately 340 CSS pixels and desk
 ## Asset archive
 
 See [ASSETS.md](ASSETS.md) for project photos, presentation and Figma PDFs, and the complete [asset inventory](assets-manifest.json). All live-site image and PDF targets were checked against the repository tree.
+
+## Journey presentation
+
+Every project description includes a numbered, connected step-card sequence with actor labels, icons, short action descriptions, and an intended destination. Case studies present designed user journeys; Accenture presents the documented simulation design workflow. The sequences use the project palette, horizontal cards on wider screens, and a vertical connected layout on narrow screens. They are static ordered lists, not extra interactive controls. Meta retains private invitations before group sharing; PlayStation retains mutual Crowns and player choice. Prototype screenshots remain separate from these explanatory flow diagrams.
