@@ -634,3 +634,9 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .case-pdf-sony{background:#0a204b;border-color:#6e9add}
 .work-card-preview .sony-showcase figcaption,
 .folder-stack>.folder .sony-showcase figcaption{background:#102d65;color:#f3f7ff}
+
+/* Keep descriptive text readable on the dark PlayStation folder. */
+.folder-stack>.folder-three .project-subtitle{color:#edf4ff}
+.folder-stack>.folder-three .folder-heading h2{color:#f3f7ff}
+.folder-nav-3[aria-pressed="true"]:focus-visible{box-shadow:inset 0 0 0 3px #bdd7ff}
+.case-pdf-phones button:focus-visible{outline-color:#f3f7ff}
