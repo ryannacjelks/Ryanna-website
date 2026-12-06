@@ -721,3 +721,10 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .work-card-open[data-project="accenture"] .iteration-screens>div{background:#e6ccda;border-color:#ae8099}
 .work-card-open[data-project="accenture"] .iteration-screens b{background:#563449;color:#fff}
 .work-card-open[data-project="accenture"] .iteration-screens i{background:#b98ba4}
+
+/* Final project assignment: Twitch soft violet, Unity Hub amethyst. */
+.idea-twitch,#folder-twitch,.folder-nav-1,#detail[data-project="twitch"],.work-card-open[data-project="twitch"]{--project-bg:#d7c7ef;--project-ink:#40304f;--project-accent:#674681}
+#detail[data-project="unity"],.work-card-open[data-project="unity"]{--project-bg:#9966cc;--project-ink:#160b20;--project-accent:#160b20}
+#detail[data-project="twitch"] :is(.case-outcome,.case-flow li){background:#eee4fa;border-color:#b79dce}
+.pin-twitch svg>path:first-child{fill:#c3abe0;stroke:#674681}
+.work-card-open[data-project="unity"] .unity-showcase figcaption{background:var(--project-bg);color:var(--project-ink)}

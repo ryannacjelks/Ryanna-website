@@ -39,13 +39,13 @@ All Work is sorted by the latest project date, newest first. The cork board and 
 
 | Project | Background | Accent | Cork-board thumbtack |
 | --- | --- | --- | --- |
-| Twitch | Amethyst `#9966cc` | `#160b20` | Star |
+| Twitch | Soft violet `#d7c7ef` | `#674681` | Star |
 | Meta | Ice blue `#e0f4ff` | `#075c9e` | Heart |
 | PlayStation | Sapphire `#0f52ba` | `#d7e9ff` | Controller |
-| Unity Hub | Soft violet `#d7c7ef` | `#674681` | Not featured on the cork board |
+| Unity Hub | Amethyst `#9966cc` | `#160b20` | Not featured on the cork board |
 | Accenture | Dusty mauve `#c5a0b5` | `#563449` | Not featured on the cork board |
 
-The requested project palettes are Twitch amethyst, Meta ice blue, PlayStation sapphire, Unity Hub soft violet, and Accenture dusty mauve. The cork-board notes, thumbtacks, folders, active tabs, and description backgrounds use these palettes. PlayStation uses light text and contrasting controls on its dark surfaces. All Work cards and their captions use the same palette as the corresponding featured note, folder, and case study. All five project backgrounds are distinct: amethyst, ice blue, sapphire, soft violet, and dusty mauve. Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
+The requested project palettes are Twitch soft violet, Meta ice blue, PlayStation sapphire, Unity Hub amethyst, and Accenture dusty mauve. The cork-board notes, thumbtacks, folders, active tabs, and description backgrounds use these palettes. PlayStation uses light text and contrasting controls on its dark surfaces. All Work cards and their captions use the same palette as the corresponding featured note, folder, and case study. All five project backgrounds are distinct: soft violet, ice blue, sapphire, amethyst, and dusty mauve. Project description backgrounds match their project palette. Dialogs opened from All Work also show a project-specific icon.
 
 ## Visual sources and transparency
 
