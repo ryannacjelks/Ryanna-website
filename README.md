@@ -187,3 +187,7 @@ Three expandable visuals are used: Crowns and Rings rendered from Figma PDF page
 ### Featured order
 
 The cork board and scroll-stacking folders feature Community Climb, Where Plans Go to Die?, and PlayStation Connections. All Work follows those three with Unity Hub and Accenture. PlayStation’s pinned note, featured folder, active tab, and description use `#dfe8ff` with accent `#234a8c`.
+
+### Updated PlayStation visuals
+
+The supplied December 6 screenshots replace the previous PDF-rendered PlayStation images in Featured Work, All Work, the case study, and its zoom gallery. Current files are `images/sony-crowns-updated.png`, `images/sony-familiar-faces-updated.png`, and `images/sony-rings-updated.png`. They are preserved as supplied, with updated dimensions and alt text. The PDF resources remain available; the displayed-image disclosure now describes the supplied screenshots.
