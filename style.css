@@ -677,3 +677,8 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 /* Stable green contact symbol, independent of platform emoji fonts. */
 .contact h2>.contact-spark{color:#7caf3e}
 .contact-spark svg{display:block;width:1em;height:1em;overflow:visible}
+
+/* A quiet connection motif for the contact invitation. */
+.contact h2>.contact-orbit{width:1.12em;height:1.12em;top:-.05em;right:3%;color:#93659f}
+.contact-orbit svg{display:block;width:100%;height:100%;overflow:visible}
+@media(max-width:600px){.contact h2>.contact-orbit{width:1em;height:1em;right:0;top:-.2em}}
