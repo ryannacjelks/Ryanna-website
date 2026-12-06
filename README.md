@@ -28,6 +28,7 @@ The content distinguishes confirmed project outcomes from proposed testing. No p
 
 | Project | Context | Date |
 | --- | --- | --- |
+| PlayStation Connections | Sony PlayStation Connected by Play challenge; Crowns, Familiar Faces, and Rings | December 2026 |
 | Community Climb | Twitch Design Challenge winner; mobile Hype Train experience | September–October 2026 |
 | Where Plans Go to Die? | Meta Design Challenge; event planning and individual RSVPs in messaging | August–September 2026 |
 | Unity Hub | Inclusive campus app prototype for Indiana University | August–November 2024 |
@@ -174,3 +175,11 @@ PDF-rendered Twitch image assets use the `images/twitch-figma-*.webp` prefix. Th
 ### Meta Figma export and original screens
 
 `meta-figma-export.pdf` is the supplied full 22-page Figma export. The Meta case study includes **View Figma export (PDF)** alongside its original presentation and interactive Figma links. `images/meta-figma-*.webp` are lossless renders of pages 10, 11, 15, and 17. These four preview-matching screens support enlargement and zoom; other PDF pages are not added to the case-study gallery. Source page numbers and alt text are stored in `originalScreens.meta` in `app.js`.
+
+## PlayStation Connections
+
+A fifth project in All Work, using the existing case-study layout and a blue palette. Ryanna’s role is UX/UI Design Team Member in a four-person team, with presentation and user-research focus. The contribution includes organizing deliverables, a project calendar, and the slide deck. Research and design details are grounded in the supplied project brief, team presentation, concept document, and Figma export.
+
+The case study explains the team’s 12 gamer interviews, recognition and rejection barriers, Crowns (mutual temporary endorsement), Familiar Faces (repeat-encounter notifications), and Rings (social-openness preferences). Proposed outcomes and testing measures are clearly distinguished from shipped or measured results. The transparency note includes the team’s disclosed use of AI for interview summarization and theme identification.
+
+Three expandable visuals are used: Crowns and Rings rendered from Figma PDF pages 7 and 6, and Familiar Faces from presentation slide 25. Presentation content is split without changing slide content to meet upload limits: `playstation-presentation-part-1.pdf` (slides 1–23), `playstation-presentation-part-2.pdf` (24–36), and `playstation-presentation-appendix.pdf` (37–59). `playstation-connections-figma.pdf` contains the full design export. A live Figma URL has not been supplied; the PDF is available instead. The existing three featured homepage projects remain in place.

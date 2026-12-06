@@ -556,3 +556,17 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
 .case-pdf-meta .case-pdf-phones{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 @media(max-width:800px){.case-pdf-meta .case-pdf-phones{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}}
 @media(max-width:600px){.case-pdf-meta .case-pdf-phones{grid-template-columns:1fr;max-width:280px}}
+
+/* PlayStation Connections extends the project gallery and case-study system. */
+#detail[data-project="sony"]{--description-bg:#dfe8ff;--description-accent:#234a8c;background:var(--description-bg);border-color:var(--description-accent)}
+.project-dialog-icon.icon-sony{background:#dfe8ff;color:#234a8c}
+.work-card-preview .project-visual.sony-showcase{display:flex;flex-direction:column;justify-content:center;gap:0;padding:0;background:#11192d}
+.sony-showcase>img{display:block;width:100%;height:auto;min-height:0;object-fit:contain}
+.work-card-preview .sony-showcase figcaption{position:static;padding:22px;text-align:center;color:#f4f7ff;background:#152549;font-size:13px;line-height:1.7}
+.sony-showcase figcaption strong,.sony-showcase figcaption span{display:block}
+.sony-showcase figcaption strong{font:400 clamp(16px,2vw,24px)/1.5 Georgia;margin-bottom:8px}
+.case-pdf-sony{background:#101d37;border-color:#355da4}
+.case-pdf-sony .case-pdf-phones{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case-pdf-sony .case-pdf-phones button:first-child{grid-column:1/-1}
+.case-pdf-sony .case-pdf-phones img{max-height:420px;object-fit:contain;border-radius:6px}
+@media(max-width:600px){.case-pdf-sony .case-pdf-phones{grid-template-columns:1fr;max-width:none}.case-pdf-sony .case-pdf-phones button:first-child{grid-column:auto}}
