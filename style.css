@@ -840,3 +840,8 @@ nav .brand .brand-spark{display:inline-flex;width:25px;height:25px;margin-left:7
 
 /* Glossy green brand spark with a shallow raised edge. */
 nav .brand .brand-spark{width:29px;height:31px;color:#77ad3d;filter:drop-shadow(0 2px 1px #35542326)}
+
+/* Keep the italic j descender clear of the decorative spark. */
+nav .brand{display:inline-flex;align-items:center;gap:10px;line-height:1.5;letter-spacing:0;overflow:visible;padding:2px 3px 8px 1px;text-decoration:none}
+nav .brand .brand-letters{display:block;margin:0;padding:0 5px 2px 0;font:inherit;letter-spacing:-.025em;color:inherit;line-height:1.5;overflow:visible}
+nav .brand .brand-spark{flex:none;margin-left:0}
