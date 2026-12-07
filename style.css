@@ -778,3 +778,7 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
  .journey-step:not(:last-child)::after{left:33px;top:calc(100% + 1px);width:2px;height:20px}
  .journey-step:not(:last-child)::before{left:29px;right:auto;top:calc(100% + 13px)}
 }
+
+/* A crown marks the Twitch challenge win. */
+.folder-highlights .challenge-win{position:relative;list-style:none;padding-left:3px}
+.challenge-win .win-crown{position:absolute;left:-23px;top:.18em;width:18px;height:18px}
