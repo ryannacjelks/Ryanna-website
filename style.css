@@ -758,3 +758,23 @@ dialog.screen-viewer{width:calc(100% - 24px);max-width:1300px;height:calc(100dvh
  .journey-step:not(:last-child)::before{left:35px;right:auto;top:calc(100% + 15px);border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid var(--journey-accent);border-bottom:0}
 }
 @media print{.journey-steps{display:block}.journey-step{break-inside:avoid;margin-bottom:12px}.journey-step::before,.journey-step::after{display:none}}
+
+/* Compact flow cards: number, icon, actor, and action only. */
+.project-journey{padding-block:20px;border:0}
+.project-journey>h3{margin-bottom:20px}
+.journey-steps{gap:18px}
+.journey-step{padding:14px 12px;border-radius:12px}
+.journey-step-top{margin-bottom:14px}
+.journey-icon{width:36px;height:36px;flex-basis:36px;border-radius:11px}
+.journey-icon svg{width:21px;height:21px}
+.journey-number{font-size:12px}
+.journey-actor{font-size:12px;margin-bottom:8px}
+.project-journey .journey-step h4{font-size:16px;line-height:1.4;margin:0}
+.journey-step:not(:last-child)::after{top:33px;width:16px}
+.journey-step:not(:last-child)::before{right:-17px;top:29px}
+@media(max-width:850px){
+ .journey-steps{gap:22px}
+ .journey-step{padding:16px}
+ .journey-step:not(:last-child)::after{left:33px;top:calc(100% + 1px);width:2px;height:20px}
+ .journey-step:not(:last-child)::before{left:29px;right:auto;top:calc(100% + 13px)}
+}
