@@ -834,3 +834,6 @@ footer{font-size:12px;letter-spacing:.5px}
  .contact h2{font-size:clamp(36px,9vw,52px);line-height:1.15;max-width:100%}
  .contact h2 em{display:inline-block;max-width:calc(100% - 12px)}
 }
+
+/* Rounded, consistent brand spark on both pages. */
+nav .brand .brand-spark{display:inline-flex;width:25px;height:25px;margin-left:7px;vertical-align:middle;color:#936397;line-height:1}nav .brand .brand-spark svg{display:block;width:100%;height:100%}
