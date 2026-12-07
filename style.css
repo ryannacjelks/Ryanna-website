@@ -853,3 +853,9 @@ nav .brand{display:inline-flex;align-items:center;justify-content:center;gap:0;p
 nav .brand .brand-monogram{display:block;width:82px;height:64px;overflow:visible}
 nav .brand:focus-visible{outline:2px solid #304827;outline-offset:4px;border-radius:19px}
 @media(max-width:600px){nav .brand{width:72px;height:56px}nav .brand .brand-monogram{width:72px;height:56px}}
+
+/* People-first connection bloom beside the original initials. */
+nav .brand{display:inline-flex;align-items:center;justify-content:flex-start;gap:9px;width:auto;height:auto;padding:2px 3px 7px 1px;font-family:var(--font-heading);font-size:35px;font-style:italic;font-weight:500;line-height:1.5;overflow:visible}
+nav .brand .brand-letters{display:block;margin:0;padding:0 5px 2px 0;font:inherit;line-height:1.5;letter-spacing:-.025em;color:inherit;overflow:visible}
+nav .brand .brand-bloom{display:block;flex:none;width:43px;height:43px;filter:drop-shadow(0 2px 1px #51435e1a)}
+@media(max-width:600px){nav .brand{width:auto;height:auto;font-size:33px;gap:6px}nav .brand .brand-bloom{width:37px;height:37px}}
