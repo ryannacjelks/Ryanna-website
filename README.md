@@ -139,3 +139,7 @@ See [ASSETS.md](ASSETS.md) for project photos, presentation and Figma PDFs, and 
 ## Journey presentation
 
 Every project description includes a compact, connected step-card sequence showing only a step number, icon, actor label, and action title. Brief descriptions, extra summaries, and destination panels are not displayed. Case studies present designed user journeys; Accenture presents the documented simulation design workflow. The sequences use the project palette, horizontal cards on wider screens, and a vertical connected layout on narrow screens. They are static ordered lists, not extra interactive controls. Meta retains private invitations before group sharing; PlayStation retains mutual Crowns and player choice. Prototype screenshots remain separate from these explanatory flow diagrams.
+
+## Typography
+
+Atkinson Hyperlegible Next is used for body text, navigation, labels, buttons, and compact flow cards. Fraunces is used for headings and project titles, including italic accents. The full variable fonts are self-hosted under `fonts/`, with normal and italic styles, `font-display: swap`, and system fallbacks. Both SIL Open Font Licenses are included alongside the font files. Font sources: [Atkinson Hyperlegible Next](https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblenext) and [Fraunces](https://github.com/google/fonts/tree/main/ofl/fraunces). Smaller interface labels were enlarged where needed and tight heading spacing relaxed. Prototype images and PDF typography are unchanged.
