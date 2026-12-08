@@ -870,3 +870,10 @@ nav .brand .brand-orbit{display:block;flex:none;width:53px;height:44px;overflow:
 
 /* Platform-independent thin arrows: SVG avoids mobile emoji rendering. */
 svg.ui-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.12em;flex-shrink:0;overflow:visible;pointer-events:none}
+
+/* Mobile featured tabs open a separate, full-screen project view. */
+@media screen and (max-width:760px){
+ html:has(#detail[open]),body:has(#detail[open]){overflow:hidden}
+ #detail[open]{position:fixed;inset:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:100dvh;border:0;border-radius:0;padding:20px 6% max(28px,env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain}
+ #detail #close{position:sticky;top:0;z-index:5;min-height:44px;padding:10px 16px;background:var(--description-bg,var(--paper));color:inherit;border-color:currentColor}
+}
