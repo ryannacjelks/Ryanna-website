@@ -867,3 +867,6 @@ nav .brand .brand-orbit{display:block;flex:none;width:53px;height:44px;overflow:
 /* Match the contact invitation to the Small Idea Orbit brand mark. */
 .contact h2>.contact-orbit{width:1.35em;height:1.1em;top:0;right:3%}
 @media(max-width:600px){.contact h2>.contact-orbit{width:1.1em;height:.9em;right:0;top:0}}
+
+/* Platform-independent thin arrows: SVG avoids mobile emoji rendering. */
+svg.ui-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.12em;flex-shrink:0;overflow:visible;pointer-events:none}
