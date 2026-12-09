@@ -948,3 +948,24 @@ nav .brand{font-family:var(--font-heading);font-size:26px;font-weight:500;font-s
 /* Stronger toolkit heading with a tighter transition into the list. */
 .skills-list h3{font-size:clamp(32px,4vw,46px);line-height:1.15;margin:10px 0 14px;letter-spacing:-.025em}
 .skills-list .skills-category:first-of-type{padding-top:10px}
+
+/* Full-screen mobile navigation, separate from project dialogs. */
+nav .menu-toggle{display:none}
+#mobile-navigation{position:fixed;inset:0;width:100%;max-width:none;height:100dvh;max-height:100dvh;margin:0;padding:22px 6% max(24px,env(safe-area-inset-bottom));border:0;border-radius:0;background:#f7eafa;color:#3e3552;overflow-y:auto}
+#mobile-navigation .mobile-menu-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#mobile-navigation h2{font:500 25px/1.3 var(--font-heading);padding:0;margin:0;letter-spacing:-.025em}
+#mobile-navigation .menu-close,nav .menu-toggle{width:50px;height:50px;flex:none;align-items:center;justify-content:center;padding:12px;border:0;border-radius:15px;background:#30283f;color:white}
+#mobile-navigation .menu-close{display:flex}
+.menu-toggle svg,.menu-close svg{display:block;width:26px;height:26px}
+#mobile-navigation .mobile-menu-label{font:13px/1.5 var(--font-body);letter-spacing:1px;margin:30px 0 14px;color:#63536e}
+#mobile-navigation nav{height:auto;min-height:0;display:flex;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:0;border:0;background:transparent}
+#mobile-navigation nav a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;min-height:64px;color:inherit;font:500 clamp(30px,8vw,44px)/1.2 var(--font-heading);letter-spacing:-.025em;border-bottom:1px solid #695b7826}
+#mobile-navigation nav small{font:14px var(--font-body);color:#674681}
+#mobile-navigation .mobile-menu-contact{display:flex;align-items:center;justify-content:center;min-height:52px;padding:14px;margin-top:28px;background:#674681;color:#fff;border-radius:10px;font:600 17px/1.4 var(--font-body)}
+#mobile-navigation button:focus-visible,#mobile-navigation a:focus-visible,nav .menu-toggle:focus-visible{outline:3px solid #075c9e;outline-offset:4px}
+html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:hidden}
+@media(max-width:760px){
+ body>nav .desktop-nav{display:none}
+ body>nav .menu-toggle:not([hidden]){display:flex}
+ body>nav{flex-wrap:nowrap;justify-content:space-between}
+}
