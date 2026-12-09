@@ -132,9 +132,22 @@ caseStudies.accenture={
  next:'Check whether users can discover the new feature and complete its main task before refining the interaction.'
 };
 
+
+const interactivePrototypes={twitch:{url:"https://www.figma.com/proto/7Qe9ejnNKz1l40ceNkne9L/Community-Climb-%E2%80%93-Mobile?node-id=67-1089&page-id=1%3A2&starting-point-node-id=67%3A1089&scaling=scale-down&content-scaling=fixed",embed:"https://embed.figma.com/proto/7Qe9ejnNKz1l40ceNkne9L/Community-Climb-%E2%80%93-Mobile?node-id=67-1089&page-id=1%3A2&starting-point-node-id=67%3A1089&scaling=scale-down&content-scaling=fixed&embed-host=ryanna-jelks-portfolio"}};
+function renderInteractivePrototype(id){
+ const prototype=interactivePrototypes[id];if(!prototype)return '';
+ return '<section class="case-section interactive-prototype"><h3>Try the prototype</h3><p>Explore Community Climb in the original interactive Figma prototype.</p><details class="prototype-player"><summary>Try interactive prototype</summary><p class="case-context">Click or tap inside the prototype to explore. Use Figma’s fullscreen control for more room.</p><iframe data-prototype-src="'+prototype.embed.replaceAll('&','&amp;')+'" title="Community Climb interactive Figma prototype" allowfullscreen loading="lazy"></iframe></details><p class="prototype-fallback"><a href="'+prototype.url.replaceAll('&','&amp;')+'" target="_blank" rel="noopener noreferrer">Open prototype in Figma</a> · If the embed cannot load, use this link. Viewing follows the file’s Figma sharing permissions.</p></section>';
+}
+content.addEventListener('toggle',event=>{
+ const player=event.target;if(!player.matches?.('.prototype-player'))return;
+ const frame=player.querySelector('iframe');
+ if(player.open)frame.src=frame.dataset.prototypeSrc;else frame.removeAttribute('src');
+},true);
+dialog.addEventListener('close',()=>content.querySelectorAll('.prototype-player').forEach(player=>{player.open=false;player.querySelector('iframe').removeAttribute('src')}));
+
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
-  return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
+  return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
   '<section class="case-section"><h3>My contribution</h3><p>'+s.contribution+'</p></section>'+
   (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
   (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
