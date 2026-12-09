@@ -1034,3 +1034,26 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 .flow-reopen{writing-mode:horizontal-tb;white-space:nowrap;min-width:112px;min-height:44px;padding:10px}
 .prototype-flow-shell.flows-collapsed{grid-template-columns:112px minmax(0,1fr)}
 @media(max-width:600px){.prototype-flow-shell:not(.flows-collapsed){grid-template-columns:minmax(0,1fr)}.prototype-flow-panel .prototype-flow-buttons{flex-direction:row;flex-wrap:wrap}.prototype-flow-panel .prototype-flow-buttons button{flex:1;min-width:70px}.prototype-flow-shell.flows-collapsed{grid-template-columns:minmax(0,1fr)}.flow-reopen{justify-self:start}}
+
+/* Align the complete introduction with the center of the cork board. */
+@media screen and (min-width:1001px){
+ .idea-hero{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:auto auto auto auto;column-gap:4%;row-gap:20px;height:auto;min-height:0;max-height:none;padding:28px 5% 34px;align-items:center}
+ .idea-hero>.topline{position:static;grid-column:1/-1;margin:0 0 22px}
+ .idea-hero>.hero-caption{position:static;grid-column:1;grid-row:2;align-self:center;max-width:none;width:100%;margin:0}
+ .idea-hero>.idea-board{position:relative;grid-column:2;grid-row:2;top:auto;right:auto;left:auto;transform:none;width:100%;max-width:750px;height:550px;justify-self:center;margin:0}
+ .idea-hero>.board-motto{position:static;grid-column:2;grid-row:3;transform:none;width:100%;max-width:none;margin:0;text-align:center}
+ .idea-hero>.hero-bottom{position:static;grid-column:1/-1;grid-row:4;margin:18px 0 0}
+}
+.idea-hero .hero-caption h1{margin-bottom:18px}
+.idea-hero .hero-caption>p{margin-bottom:16px}
+.idea-hero .hero-caption .hero-actions{margin-top:20px}
+@media screen and (max-width:1000px){
+ .idea-hero{gap:22px}
+ .idea-hero>.hero-caption{align-self:center;max-width:660px}
+}
+@media screen and (max-width:600px){
+ .idea-hero>.hero-caption{max-width:420px;width:100%;margin:0;align-self:center}
+ .idea-hero .hero-caption h1{margin-bottom:18px}
+ .hero-graduation{margin-top:6px}
+ .idea-hero .hero-caption .internship-interest strong{margin-top:8px}
+}
