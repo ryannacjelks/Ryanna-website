@@ -36,12 +36,6 @@ const originalScreens={
  {src:'images/unity-hub-profile.webp',title:'Unity Hub — Profile',alt:'Original Unity Hub sample Profile screen with liked events, upcoming events, and friends.'}
  ]
 };
-function renderOriginalScreens(id){
- const screens=originalScreens[id];
- if(!screens)return '';
- return '<section class="case-section original-screens"><h3>Inspect the original screens</h3><p>'+((id==='twitch'||id==='meta')?'The preview screens, rendered directly from the Figma PDF. Open a screen and zoom in to inspect the details.':'Open a screen to enlarge it, zoom in, and inspect the interface details.')+'</p><div class="screen-grid">'+screens.map((screen,index)=>'<button type="button" class="screen-thumb" data-screen-project="'+id+'" data-screen-index="'+index+'" aria-haspopup="dialog" aria-label="Enlarge '+screen.title+'"><img src="'+screen.src+'" alt="'+screen.alt+'" loading="lazy"><span>'+screen.title+'</span><small>Enlarge screen</small></button>').join('')+'</div></section>';
-}
-
 function caseStudyVisual(id){
  if(id==='sony'){
   return '<figure class="case-pdf-preview case-pdf-sony"><div class="case-pdf-phones">'+originalScreens.sony.map((screen,index)=>'<button type="button" data-screen-project="sony" data-screen-index="'+index+'" aria-haspopup="dialog" aria-label="Enlarge '+screen.title+'"><img src="'+screen.src+'" alt="'+screen.alt+'" width="'+screen.width+'" height="'+screen.height+'"><span>'+screen.title.replace('PlayStation — ','')+'</span></button>').join('')+'</div><figcaption>Original prototype visuals · Select a feature to inspect</figcaption></figure>';
@@ -54,6 +48,9 @@ function caseStudyVisual(id){
     }).join('')+'</div><figcaption>Original Figma screens · Rendered from the '+(isMeta?'Meta':'Community Climb')+' PDF · Select a screen to enlarge</figcaption></figure>';
   }
 
+  if(id==='unity'){
+    return '<figure class="case-pdf-preview"><div class="case-pdf-phones">'+originalScreens.unity.map((screen,index)=>'<button type="button" data-screen-project="unity" data-screen-index="'+index+'" aria-haspopup="dialog" aria-label="Enlarge '+screen.title+'"><img src="'+screen.src+'" alt="'+screen.alt+'" loading="lazy"><span>'+screen.title+'</span></button>').join('')+'</div><figcaption>Original Figma screens · Select a screen to enlarge</figcaption></figure>';
+  }
   const preview=document.querySelector('.'+(id==='unity'?'unity':id)+'-showcase');
   return preview ? '<div class="case-visual">'+preview.outerHTML+'</div>' : '';
 }
@@ -153,7 +150,7 @@ function renderCaseStudy(id,p){
   '<section class="case-section"><h3>My contribution</h3><p>'+s.contribution+'</p></section>'+
   (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
   (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
-  caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>'+renderOriginalScreens(id)+
+  caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>'+
   (s.gaps?'<section class="case-section"><h3>UX gaps → prototype responses</h3><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>'+gap+'</h4><p>'+response+'</p></li>').join('')+'</ol></section>':'')+
   (s.componentChoices?'<section class="case-section"><h3>Interface and component choices</h3><p>'+s.componentChoices+'</p></section>':'')+
   renderUserFlow(id)+
