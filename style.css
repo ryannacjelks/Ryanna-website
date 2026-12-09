@@ -986,3 +986,20 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
    font-size:clamp(24px,6.2vw,30px);line-height:1.2;overflow-wrap:normal;text-wrap:balance;
  }
 }
+
+/* Readable introduction measure and deliberate spacing, preserving all copy. */
+.idea-hero .hero-caption{min-width:0}
+.idea-hero .hero-caption h1{margin-bottom:22px}
+.idea-hero .hero-caption>p{max-width:58ch;margin:0 0 20px;font-size:16px;line-height:1.65;text-wrap:pretty}
+.hero-graduation{display:block;margin-top:8px}
+.idea-hero .hero-caption .internship-interest strong{display:block;margin-top:10px}
+.idea-hero .hero-caption .hero-actions{margin-top:24px;gap:12px;flex-wrap:wrap}
+@media(max-width:1000px){
+ .idea-hero .hero-caption{width:100%;max-width:660px;align-self:flex-start;margin-top:4px}
+ .idea-hero .hero-caption h1{margin-bottom:20px}
+}
+@media(max-width:600px){
+ .idea-hero .hero-caption{max-width:100%}
+ .idea-hero .hero-caption>p{max-width:100%;margin-bottom:18px}
+ .idea-hero .hero-caption .hero-actions{margin-top:20px}
+}
