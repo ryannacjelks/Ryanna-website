@@ -932,3 +932,6 @@ nav .brand:focus-visible{outline:2px solid currentColor;outline-offset:4px;borde
  .idea-board .idea-twitch{left:51%;top:15%;height:39%;--card-angle:6deg;z-index:2}
  .idea-board .idea-meta{left:28%;top:55%;height:39%;--card-angle:-2deg;z-index:3}
 }
+
+/* Skills stay visible in semantic vertical lists, without carousel controls. */
+.skills-list{margin-top:55px;padding-top:28px;border-top:1px solid #695b7840}.skills-list h3{margin:10px 0 28px}.skills-category{padding:22px 0;border-bottom:1px solid #695b7826}.skills-category h4{margin:0 0 12px;font-size:18px}.skills-category ul{display:block;margin:0;padding-left:22px;list-style:disc}.skills-category li{display:list-item;margin:7px 0;line-height:1.6;font-size:16px}

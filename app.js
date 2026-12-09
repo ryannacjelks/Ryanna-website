@@ -96,38 +96,6 @@ document.querySelector('#close').onclick=()=>dialog.close();dialog.addEventListe
 
 window.openPortfolioProject=openProject;
 
-/* Manual skills carousel: native touch scrolling, keyboard and button controls. */
-const skillsCarousel=document.querySelector('.skills-carousel');
-if(skillsCarousel){
-  const track=skillsCarousel.querySelector('.skills-track');
-  const slides=[...track.querySelectorAll('.skill-slide')];
-  const dots=[...skillsCarousel.querySelectorAll('[data-skill-index]')];
-  const status=skillsCarousel.querySelector('.skills-status');
-  const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
-  let active=0,frame=0;
-  function updateSkills(){
-    active=slides.reduce((best,slide,i)=>Math.abs(slide.offsetLeft-track.scrollLeft)<Math.abs(slides[best].offsetLeft-track.scrollLeft)?i:best,0);
-    dots.forEach((dot,i)=>{if(i===active)dot.setAttribute('aria-current','true');else dot.removeAttribute('aria-current')});
-    const message=String(active+1).padStart(2,'0')+' / 03 — '+slides[active].querySelector('h4').textContent;
-    if(status.textContent!==message)status.textContent=message;
-  }
-  function showSkill(index){
-    const next=(index+slides.length)%slides.length;
-    track.scrollTo({left:slides[next].offsetLeft,behavior:reducedMotion.matches?'auto':'smooth'});
-  }
-  skillsCarousel.querySelectorAll('[data-skill-step]').forEach(button=>button.addEventListener('click',()=>showSkill(active+Number(button.dataset.skillStep))));
-  dots.forEach((dot,i)=>dot.addEventListener('click',()=>showSkill(i)));
-  track.addEventListener('keydown',event=>{
-    const keys={ArrowLeft:active-1,ArrowRight:active+1,Home:0,End:slides.length-1};
-    if(Object.hasOwn(keys,event.key)){event.preventDefault();showSkill(keys[event.key])}
-  });
-  track.addEventListener('scroll',()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(updateSkills)},{passive:true});
-  new ResizeObserver(()=>{track.scrollTo({left:slides[active].offsetLeft,behavior:'instant'});updateSkills()}).observe(track);
-  skillsCarousel.querySelector('.skills-arrows').hidden=false;
-  skillsCarousel.querySelector('.skills-dots').hidden=false;
-  updateSkills();
-}
-
 /* Scroll-stacking featured folders, with a persistent tab row. */
 const folderStack=document.querySelector('.folder-stack');
 if(folderStack){
