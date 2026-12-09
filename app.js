@@ -65,19 +65,49 @@ function renderUserFlow(id){
  return '<section class="case-section project-journey" aria-labelledby="journey-title-'+id+'"><h3 id="journey-title-'+id+'">'+journey.label+'</h3><ol class="journey-steps" style="--flow-count:'+journey.steps.length+'">'+journey.steps.map((step,index)=>'<li class="journey-step"><div class="journey-step-top"><span class="journey-number" aria-hidden="true">'+String(index+1).padStart(2,'0')+'</span><span class="journey-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">'+journeyIcons[step.icon]+'</svg></span></div><span class="journey-actor">'+step.actor+'</span><h4>'+step.title+'</h4></li>').join('')+'</ol></section>';
 }
 
+
+/* Concise problem-to-design narratives; prototype responses are not measured outcomes. */
+caseStudies.twitch.challenge='How might a live-stream community see what it is working toward and understand what its support unlocks? Community Climb brings shared goals, streamer challenges, and community-created rewards into Twitch’s mobile experience.';
+caseStudies.meta.challenge='Group chats make it easy to suggest plans, but harder to turn them into individual commitments. Our opportunity was to make a plan concrete and answerable without leaving the conversation.';
+caseStudies.sony.challenge='A positive gaming encounter can end before a connection begins. PlayStation Connections explores how players can meet again, recognize one another, and signal social openness without the pressure of an immediate friend request.';
+caseStudies.twitch.gaps=[
+ ['The shared target is hard to follow','Placed a climb card, shared progress bar, and countdown beside the stream.'],
+ ['Support options feel separate from the goal','Brought subscriptions, gifts, and Bits into one support sheet alongside goal progress.'],
+ ['The payoff needs a clear explanation','Added an unlocked-goal state showing the streamer challenge and earned reward.']
+];
+caseStudies.meta.gaps=[
+ ['A suggestion lacks actionable details','Added an event form for a title, date, time, location, and description.'],
+ ['An organizer needs individual input before sharing','Added “Ask a few people first” between event creation and group sharing.'],
+ ['Commitments get lost in the conversation','Kept accept/decline actions and the participant view with the event inside the chat.']
+];
+caseStudies.sony.gaps=[
+ ['Interest in playing again has no low-pressure signal','Proposed mutual, temporary Crowns to express interest and influence future matching.'],
+ ['Repeat encounters go unrecognized','Added a Familiar Faces notification for previously encountered players.'],
+ ['Social openness is unclear','Added Rings to Online Status so players can communicate friendship preferences.']
+];
+caseStudies.unity.gaps=[
+ ['Students need a clear starting point','Grouped nearby events and interest categories on Home.'],
+ ['Campus opportunities are spread across places and interests','Combined location bulletin boards with recommended clubs and events in Discover.'],
+ ['Discovered events need a place to return to','Collected liked and upcoming events alongside connections in Profile.']
+];
+caseStudies.twitch.componentChoices='Kept the stream and chat as the familiar frame. Custom climb cards, a support sheet, and unlocked-goal states introduce the new feature; violet accents connect its progress and reward states.';
+caseStudies.meta.componentChoices='Kept the dark messaging interface, blue actions, and chat context. Custom event forms, individual-invitation steps, and RSVP panels extend that experience rather than introducing a separate planning app.';
+caseStudies.sony.componentChoices='Placed custom Crowns on the player profile, Familiar Faces in an in-game notification, and Rings beside Online Status. The concept uses the existing PlayStation context to make the new controls easier to locate.';
+caseStudies.unity.componentChoices='Used a consistent lavender palette, category tiles, and card layouts across Home, Discover, and Profile. A persistent three-item navigation connects the main areas of the prototype.';
+
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
-  return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
-  '<section class="case-section"><h3>The challenge</h3><p>'+s.challenge+'</p></section>'+
+  return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
   '<section class="case-section"><h3>My contribution</h3><p>'+s.contribution+'</p></section>'+
   (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
   (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
   caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>'+renderOriginalScreens(id)+
-  '<section class="case-section"><h3>The design, step by step</h3><p class="case-context">A walkthrough of the prototype and the purpose of each design choice.</p><ol class="case-decisions">'+s.decisions.map(([title,body])=>'<li><h4>'+title+'</h4><p>'+body+'</p></li>').join('')+'</ol></section>'+
+  (s.gaps?'<section class="case-section"><h3>UX gaps → prototype responses</h3><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>'+gap+'</h4><p>'+response+'</p></li>').join('')+'</ol></section>':'')+
+  (s.componentChoices?'<section class="case-section"><h3>Interface and component choices</h3><p>'+s.componentChoices+'</p></section>':'')+
   renderUserFlow(id)+
   '<section class="case-section case-outcome"><h3>Outcome</h3><p>'+s.outcome+'</p></section>'+
   '<section class="case-section"><h3>'+(s.nextTitle||'What I would test next')+'</h3><p class="case-context">'+(s.nextContext||(s.nextStages?'Proposed roadmap from the team presentation':'Proposed next steps'))+'</p>'+(s.nextStages?'<ol>'+s.nextStages.map(([title,description])=>'<li><strong>'+title+'</strong><br>'+description+'</li>').join('')+'</ol>':'<p>'+s.next+'</p>')+'</section>'+
-  '<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'<p class="disclosure">'+p.note+'</p></section></article>';
+  '<section class="case-section"><h3>Project context</h3><p class="disclosure">'+p.note+'</p></section></article>';
 }
 
 function openProject(id,opener){
