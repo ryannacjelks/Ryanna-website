@@ -969,3 +969,20 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
  body>nav .menu-toggle:not([hidden]){display:flex}
  body>nav{flex-wrap:nowrap;justify-content:space-between}
 }
+
+/* Align mobile folder edges, labels, and titles on a shared grid. */
+@media screen and (max-width:760px){
+ .mobile-folder-picker .folder-tabs button.folder-nav{
+   display:grid;grid-template-columns:minmax(0,1fr) 24px;grid-template-rows:auto auto;
+   align-content:start;align-items:center;gap:12px 10px;
+   width:100%;min-height:170px;margin-left:0;padding:34px 20px 42px;
+   clip-path:polygon(0 0,45% 0,50% 16px,96% 16px,100% 25px,100% 100%,0 100%);
+ }
+ .mobile-folder-picker .folder-tabs button.folder-nav:nth-child(2),
+ .mobile-folder-picker .folder-tabs button.folder-nav:nth-child(3){margin-left:0;margin-top:-20px}
+ .mobile-folder-picker .folder-tabs button.folder-nav>span{grid-column:2;grid-row:1;justify-self:end}
+ .mobile-folder-picker .folder-tabs button.folder-nav .mobile-folder-title{
+   grid-column:1/-1;grid-row:2;margin:0;min-width:0;
+   font-size:clamp(24px,6.2vw,30px);line-height:1.2;overflow-wrap:normal;text-wrap:balance;
+ }
+}
