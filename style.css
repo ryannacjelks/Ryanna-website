@@ -925,3 +925,10 @@ nav .brand:focus-visible{outline:2px solid currentColor;outline-offset:4px;borde
 
 /* Chronological featured order; color classes remain tied to each project. */
 .folder-stack>#folder-sony{z-index:1}.folder-stack>#folder-twitch{z-index:2}.folder-stack>#folder-meta{z-index:3}
+
+/* Match board reading order to featured work: PlayStation, Twitch, Meta. */
+@media(min-width:601px){
+ .idea-board .idea-sony{left:5%;top:11%;height:39%;--card-angle:-7deg;z-index:1}
+ .idea-board .idea-twitch{left:51%;top:15%;height:39%;--card-angle:6deg;z-index:2}
+ .idea-board .idea-meta{left:28%;top:55%;height:39%;--card-angle:-2deg;z-index:3}
+}
