@@ -1003,3 +1003,9 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
  .idea-hero .hero-caption>p{max-width:100%;margin-bottom:18px}
  .idea-hero .hero-caption .hero-actions{margin-top:20px}
 }
+
+/* Supporting project subtitles sit quietly beneath the main title. */
+#detail .case-study>.case-subtitle{font:400 16px/1.5 var(--font-body)!important;letter-spacing:0;max-width:64ch;margin:8px 0 22px}
+#detail #project-title{margin-bottom:8px}
+.folder-stack>.folder .folder-heading>.project-subtitle,.work-card-title .project-subtitle{font-size:15px;line-height:1.5;margin-top:8px}
+@media(max-width:600px){#detail .case-study>.case-subtitle{font-size:15px!important;margin-top:6px;margin-bottom:20px}}
