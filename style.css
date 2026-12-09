@@ -916,3 +916,9 @@ svg.ui-arrow path{stroke-width:2.6}
  .mobile-folder-picker .folder-tabs .folder-nav-all{display:flex;clip-path:none;border-radius:8px;min-height:52px;margin:18px 0 0;padding:15px 20px;width:100%;font-size:13px;z-index:4}
  .mobile-folder-picker .folder-tabs .folder-nav-all span{display:inline-flex}
 }
+
+/* Plain, readable name in the header. */
+nav .brand{display:inline-flex;align-items:center;width:auto;height:auto;min-height:44px;padding:4px 0;gap:0;font:600 20px/1.4 var(--font-body);letter-spacing:0;white-space:nowrap;text-decoration:none;overflow:visible}
+nav .brand:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}
+@media(max-width:600px){nav .brand{font-size:18px;width:auto;height:auto;gap:0}}
+@media(max-width:380px){nav{flex-wrap:wrap}nav div{flex-wrap:wrap}}
