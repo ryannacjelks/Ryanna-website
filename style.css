@@ -944,3 +944,7 @@ nav .brand:focus-visible{outline:2px solid currentColor;outline-offset:4px;borde
 /* Header name matches the Fraunces serif used in the hero title. */
 nav .brand{font-family:var(--font-heading);font-size:26px;font-weight:500;font-style:normal;line-height:1.4;letter-spacing:-.025em;font-optical-sizing:auto}
 @media(max-width:600px){nav .brand{font-size:23px}}
+
+/* Stronger toolkit heading with a tighter transition into the list. */
+.skills-list h3{font-size:clamp(32px,4vw,46px);line-height:1.15;margin:10px 0 14px;letter-spacing:-.025em}
+.skills-list .skills-category:first-of-type{padding-top:10px}
