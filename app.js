@@ -95,6 +95,43 @@ caseStudies.meta.componentChoices='Kept the dark messaging interface, blue actio
 caseStudies.sony.componentChoices='Placed custom Crowns on the player profile, Familiar Faces in an in-game notification, and Rings beside Online Status. The concept uses the existing PlayStation context to make the new controls easier to locate.';
 caseStudies.unity.componentChoices='Used a consistent lavender palette, category tiles, and card layouts across Home, Discover, and Profile. A persistent three-item navigation connects the main areas of the prototype.';
 
+
+/* Employer-facing summaries: personal contribution, decisions, and honest outcomes. */
+Object.assign(caseStudies.twitch,{
+ challenge:'Viewers need to understand the shared goal, how to contribute, and what their support unlocks. Community Climb connects those moments within Twitch’s mobile streaming experience.',
+ contribution:'I helped identify mobile UX gaps and develop the Figma prototype with a four-person team. Our concept combined shared goals, streamer challenges, community-created rewards, and scheduled events.',
+ outcome:'Our four-person team won the Twitch Design Challenge and delivered a Figma prototype. The concept has not shipped; engagement impact has not been measured.'
+});
+Object.assign(caseStudies.meta,{
+ challenge:'Group chats generate ideas for plans, but often leave details and commitments unresolved. We brought event creation and individual RSVPs into the conversation.',
+ contribution:'As Project Facilitator, Member of Company Interview Team, and UX/UI Design Team Member, I conducted user interviews and competitive analysis and collaborated on the Figma prototype.',
+ outcome:'Delivered a Figma prototype with a four-person team, covering event creation, individual invitations, group sharing, and RSVPs. Usability and adoption impact remain unmeasured.'
+});
+Object.assign(caseStudies.sony,{
+ challenge:'A good match can end before a gaming connection begins. We explored low-pressure ways for players to meet again, recognize one another, and signal interest in friendship.',
+ contribution:'I contributed to user research and organized the project calendar, deliverables, and presentation deck for our four-person team.',
+ research:'Interviews with 12 young adult gamers surfaced two barriers: missed recognition across encounters and fear of rejection. Players’ memories of recurring lobbies informed our focus on familiarity and optional social signals.',
+ outcome:'Delivered a three-feature concept and research-backed presentation. Crowns, Familiar Faces, and Rings remain proposed features; matchmaking changes would require game-developer support.'
+});
+Object.assign(caseStudies.unity,{
+ challenge:'Students need an accessible starting point for campus activities and connections. Unity Hub brings events, clubs, campus locations, and personal plans into one inclusivity-focused app concept.',
+ contribution:'I led a four-person team, created Figma wireframes and UX mockups, and managed the timeline to keep deliverables on schedule.',
+ outcome:'Delivered the prototype on schedule. My résumé reports a 25% improvement in team efficiency; app usage and inclusion outcomes were not measured.',
+ next:'Test whether students can find a relevant event and return to it from Profile. Use the findings to refine navigation, event details, and accessibility.'
+});
+caseStudies.accenture={
+ subtitle:'Adding and refining a platform feature',
+ facts:[['Role','Product Design Job Simulation participant'],['Format','Forage simulation'],['Timeline','December 2024'],['Focus','Feature design and iteration']],
+ challenge:'Extend a client platform with a new feature while improving its existing screens.',
+ contribution:'I completed the product design simulation, added a feature, refined existing screens, and explained the rationale behind the changes.',
+ gaps:[['A new feature needed to fit the existing platform','Added the feature and iterated on the surrounding screens within the simulation.']],
+ componentChoices:'Worked within the supplied platform screens. The published illustration represents the process; it does not show original client interfaces.',
+ caption:'Design-process illustration for the Forage simulation.',
+ outcome:'Completed the simulation with feature additions, screen iterations, and a design rationale. This was a learning project, not employment at Accenture or a shipped client product.',
+ nextTitle:'What I would validate',
+ next:'Check whether users can discover the new feature and complete its main task before refining the interaction.'
+};
+
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
   return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
