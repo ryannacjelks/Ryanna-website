@@ -176,6 +176,32 @@ content.addEventListener('toggle',event=>{
 },true);
 dialog.addEventListener('close',()=>content.querySelectorAll('.prototype-player').forEach(player=>{player.open=false;player.querySelector('iframe').removeAttribute('src')}));
 
+
+/* Explicit gap-to-team-response pairs, grounded in the prototype screens. */
+caseStudies.twitch.gaps=[
+ ['The shared goal is hard to follow','Our team placed a Community Climb card beside the live stream with the current goal, shared progress, and countdown.'],
+ ['Contribution options are disconnected from the shared target','Our team grouped subscriptions, gifted subscriptions, and Bits in a support sheet that also shows goal progress.'],
+ ['Viewers need to understand what they unlocked','Our team added a goal-unlocked state naming the streamer challenge and the reward earned by supporters.']
+];
+caseStudies.meta.gaps=[
+ ['Plans lack the details people need to decide','Our team added an event form with a title, date, time, location, and description, keeping the proposal inside messaging.'],
+ ['Organizers need individual input before posting to the group','Our team inserted “Ask a few people first” after event creation so organizers can select people and send private invitations before sharing.'],
+ ['Individual commitments get lost in the group chat','Our team added accept/decline actions and a participant view to the event panel so responses stay attached to the plan.']
+];
+caseStudies.sony.gaps=[
+ ['Players lack a low-pressure way to signal interest in another match','Our team designed temporary Crowns on player profiles. Mutual Crowns would increase the chance of matching again, subject to game-developer support.'],
+ ['Players may not recognize someone from a previous game','Our team designed a Familiar Faces notification that identifies a repeat encounter when entering a game.'],
+ ['Players cannot easily tell whether someone welcomes new friends','Our team added Rings around status icons, with friendship preferences set in Online Status.']
+];
+caseStudies.unity.gaps=[
+ ['Students need an obvious way to start exploring','Our team organized Home around nearby events and interest categories, including Exercise, Movies, Art, and Food.'],
+ ['Campus opportunities are spread across locations and interests','Our team brought location-based bulletin boards and recommended clubs, events, and friends together in Discover.'],
+ ['Students need to find their saved plans again','Our team placed liked events, upcoming events, and friends in Profile, connected through the persistent navigation.']
+];
+caseStudies.accenture.gaps=[
+ ['A new feature needed to fit the existing platform','I added a feature and refined the surrounding screens within the individual Forage simulation.']
+];
+
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
   return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
@@ -183,7 +209,7 @@ function renderCaseStudy(id,p){
   (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
   (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
   caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>'+
-  (s.gaps?'<section class="case-section"><h3>UX gaps → prototype responses</h3><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>'+gap+'</h4><p>'+response+'</p></li>').join('')+'</ol></section>':'')+
+  (s.gaps?'<section class="case-section"><h3>UX gaps and design responses</h3><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>UX gap: '+gap+'</h4><p><strong>'+(id==='accenture'?'My response: ':'Our team’s response: ')+'</strong>'+response+'</p></li>').join('')+'</ol></section>':'')+
   (s.componentChoices?'<section class="case-section"><h3>Interface and component choices</h3><p>'+s.componentChoices+'</p></section>':'')+
   renderUserFlow(id)+
   '<section class="case-section case-outcome"><h3>Outcome</h3><p>'+s.outcome+'</p></section>'+
