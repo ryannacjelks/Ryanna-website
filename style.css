@@ -1027,3 +1027,10 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 .prototype-flow-panel[hidden],.flow-reopen[hidden]{display:none!important}
 .flow-reopen:focus-visible,.flow-panel-heading button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 @media(max-width:600px){.prototype-flow-shell{grid-template-columns:110px minmax(0,1fr);gap:6px}.prototype-flow-panel{padding:7px}.prototype-flow-panel .hero-action{padding:10px;font-size:13px}.prototype-flow-shell>.prototype-player{padding:7px}.prototype-flow-shell.flows-collapsed{grid-template-columns:38px minmax(0,1fr)}.flow-reopen{min-width:38px}}
+
+/* Keep the Figma flows label horizontal and unbroken. */
+.flow-panel-heading strong{white-space:nowrap;font-size:16px;line-height:1.4}
+.prototype-flow-shell:not(.flows-collapsed){grid-template-columns:180px minmax(0,1fr)}
+.flow-reopen{writing-mode:horizontal-tb;white-space:nowrap;min-width:112px;min-height:44px;padding:10px}
+.prototype-flow-shell.flows-collapsed{grid-template-columns:112px minmax(0,1fr)}
+@media(max-width:600px){.prototype-flow-shell:not(.flows-collapsed){grid-template-columns:minmax(0,1fr)}.prototype-flow-panel .prototype-flow-buttons{flex-direction:row;flex-wrap:wrap}.prototype-flow-panel .prototype-flow-buttons button{flex:1;min-width:70px}.prototype-flow-shell.flows-collapsed{grid-template-columns:minmax(0,1fr)}.flow-reopen{justify-self:start}}
