@@ -202,6 +202,37 @@ caseStudies.accenture.gaps=[
  ['A new feature needed to fit the existing platform','I added a feature and refined the surrounding screens within the individual Forage simulation.']
 ];
 
+
+/* Verified against presentation slides; replace earlier screen-based inferences. */
+caseStudies.twitch.gaps=[
+ ['The streamer is missing from their own Hype Train','Our team designed streamer-led live challenges. The streamer plans the climb, starts it when ready, and performs each challenge when it suits the stream.'],
+ ['Rewards do not belong to the community','Our team designed fan-made rewards: fans submit art, moderators shortlist it, and the streamer selects the rewards. Selected artists receive credit.'],
+ ['Nobody knows the Hype Train is coming','Our team made climbs planned events that viewers can preview before they start, including goals, rewards, and a reminder option.']
+];
+caseStudies.twitch.gapSource='Presentation slides 24–30 and 33–39.';
+caseStudies.twitch.challenge='Hype Train starts without warning, gives streamers little control, and offers generic rewards. Our team designed Community Climb around planned events, live streamer challenges, and fan-made rewards.';
+caseStudies.meta.gaps=[
+ ['Group invitations receive silence or deflections','Our team added “Ask a few people first,” letting organizers send personalized invitations to selected individuals before sharing with the group.'],
+ ['Invitations outside the conversation add friction','Our team placed an Events module inside Messenger, so organizers can create and share a plan in the existing conversation.'],
+ ['Organizers lack clear individual responses','Our team added Yes/No actions and a “see who’s coming” view to the event banner, keeping responses visible with the plan.']
+];
+caseStudies.meta.gapSource='Presentation slides 3, 11–18, 20–29, and 50–51.';
+caseStudies.sony.gaps=[
+ ['Limited repeat encounters','Our team proposed mutual, temporary Crowns to increase the chance of matching with or against a player again. Implementation would require cooperation with game developers.'],
+ ['Fear of outright rejection','Our team designed Rings around status icons to signal openness to new friends, with preferences set in Online Status.'],
+ ['Lack of recognition across matches and games','Our team designed Familiar Faces notifications to identify players encountered before.']
+];
+caseStudies.sony.gapSource='Presentation slides 21 and 24–27; implementation limits on slide 30.';
+caseStudies.unity.gaps=[
+ ['Participants wanted ways to share events','Our team added share buttons to the Event Details and Profile screens in the final prototype.'],
+ ['Participants wanted their clubs visible in Profile','Our team added a Profile section listing clubs and a control for adding clubs they join.'],
+ ['Participants requested a more visually appealing interface','Our team added images, event information, and a colored banner in the final prototype.']
+];
+caseStudies.unity.gapSource='Presentation slides 11–17; final changes documented on slide 17.';
+caseStudies.unity.componentChoices='The presentation credits the iOS 16 UI Kit for Figma. The final prototype adds project-specific event cards, imagery, a profile banner, and club controls.';
+delete caseStudies.accenture.gaps;
+delete caseStudies.accenture.gapSource;
+
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
   return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
@@ -209,7 +240,7 @@ function renderCaseStudy(id,p){
   (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
   (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
   caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>'+
-  (s.gaps?'<section class="case-section"><h3>UX gaps and design responses</h3><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>UX gap: '+gap+'</h4><p><strong>'+(id==='accenture'?'My response: ':'Our team’s response: ')+'</strong>'+response+'</p></li>').join('')+'</ol></section>':'')+
+  (s.gaps?'<section class="case-section"><h3>UX gaps and design responses</h3><p class="case-context">'+(s.gapSource||'')+'</p><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>UX gap: '+gap+'</h4><p><strong>'+(id==='accenture'?'My response: ':'Our team’s response: ')+'</strong>'+response+'</p></li>').join('')+'</ol></section>':'')+
   (s.componentChoices?'<section class="case-section"><h3>Interface and component choices</h3><p>'+s.componentChoices+'</p></section>':'')+
   renderUserFlow(id)+
   '<section class="case-section case-outcome"><h3>Outcome</h3><p>'+s.outcome+'</p></section>'+
