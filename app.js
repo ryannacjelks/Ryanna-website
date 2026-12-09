@@ -133,10 +133,29 @@ caseStudies.accenture={
 const interactivePrototypes={twitch:{url:"https://www.figma.com/proto/7Qe9ejnNKz1l40ceNkne9L/Community-Climb-%E2%80%93-Mobile?node-id=67-1089&page-id=1%3A2&starting-point-node-id=67%3A1089&scaling=scale-down&content-scaling=fixed",embed:"https://embed.figma.com/proto/7Qe9ejnNKz1l40ceNkne9L/Community-Climb-%E2%80%93-Mobile?node-id=67-1089&page-id=1%3A2&starting-point-node-id=67%3A1089&scaling=scale-down&content-scaling=fixed&embed-host=ryanna-jelks-portfolio"}};
 interactivePrototypes.meta={"url":"https://www.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?node-id=171-15&page-id=0%3A1&starting-point-node-id=171%3A15&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1","embed":"https://embed.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?node-id=171-15&page-id=0%3A1&starting-point-node-id=171%3A15&scaling=scale-down&content-scaling=fixed&embed-host=ryanna-jelks-portfolio&show-proto-sidebar=true"};
 interactivePrototypes.sony={"url":"https://www.figma.com/proto/ruPh0MjVnEjDAvNGxbzWcF/P3T2_PlaystationDesign?node-id=29-52&page-id=0%3A1&scaling=min-zoom&content-scaling=fixed","embed":"https://embed.figma.com/proto/ruPh0MjVnEjDAvNGxbzWcF/P3T2_PlaystationDesign?node-id=29-52&page-id=0%3A1&scaling=min-zoom&content-scaling=fixed&embed-host=ryanna-jelks-portfolio"};
+interactivePrototypes.meta.flows=[{"label":"Flow 1","url":"https://www.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?page-id=0%3A1&node-id=171-15&scaling=scale-down&content-scaling=fixed&starting-point-node-id=171%3A15","embed":"https://embed.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?page-id=0%3A1&node-id=171-15&scaling=scale-down&content-scaling=fixed&starting-point-node-id=171%3A15&embed-host=ryanna-jelks-portfolio&show-proto-sidebar=false"},{"label":"Flow 2","url":"https://www.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?page-id=0%3A1&node-id=171-239&scaling=scale-down&content-scaling=fixed&starting-point-node-id=171%3A239","embed":"https://embed.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?page-id=0%3A1&node-id=171-239&scaling=scale-down&content-scaling=fixed&starting-point-node-id=171%3A239&embed-host=ryanna-jelks-portfolio&show-proto-sidebar=false"},{"label":"Flow 3","url":"https://www.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?page-id=0%3A1&node-id=411-1046&scaling=scale-down&content-scaling=fixed&starting-point-node-id=411%3A1046","embed":"https://embed.figma.com/proto/QZKko7KMSvq2iVDj4BPtyV/P1T5_Figma?page-id=0%3A1&node-id=411-1046&scaling=scale-down&content-scaling=fixed&starting-point-node-id=411%3A1046&embed-host=ryanna-jelks-portfolio&show-proto-sidebar=false"}];
 function renderInteractivePrototype(id){
  const prototype=interactivePrototypes[id];if(!prototype)return '';
+ if(prototype.flows)return renderMultiFlowPrototype(id,prototype);
  return '<section class="case-section interactive-prototype"><h3>Try the prototype</h3><p>Explore '+data[id].title+' in the original interactive Figma prototype.'+(id==='meta'?'':'')+'</p><details class="prototype-player"><summary>Try interactive prototype</summary><p class="case-context">Click or tap inside the prototype to explore. Use Figma’s fullscreen control for more room.</p><iframe data-prototype-src="'+prototype.embed.replaceAll('&','&amp;')+'" title="'+data[id].title+' interactive Figma prototype" allowfullscreen loading="lazy"></iframe></details><p class="prototype-fallback"><a href="'+prototype.url.replaceAll('&','&amp;')+'" target="_blank" rel="noopener noreferrer">Open prototype in Figma</a> · If the embed cannot load, use this link. Viewing follows the file’s Figma sharing permissions.</p></section>';
 }
+
+function renderMultiFlowPrototype(id,prototype){
+ const first=prototype.flows[0],escapeUrl=url=>url.replaceAll('&','&amp;');
+ return '<section class="case-section interactive-prototype" data-prototype-project="'+id+'"><h3>Try the prototype</h3><p>Choose one of the three Meta flows to load its starting screen.</p><div class="prototype-flow-buttons" role="group" aria-label="Choose Meta prototype flow">'+prototype.flows.map((flow,index)=>'<button type="button" class="hero-action secondary" data-prototype-flow="'+index+'" aria-pressed="'+(index===0)+'">'+flow.label+'</button>').join('')+'</div><details class="prototype-player"><summary>Try interactive prototype</summary><p class="prototype-flow-status" role="status">Flow 1 selected</p><iframe data-prototype-src="'+escapeUrl(first.embed)+'" title="Meta interactive prototype — Flow 1" allowfullscreen loading="lazy"></iframe></details><p class="prototype-fallback"><a data-prototype-fallback href="'+escapeUrl(first.url)+'" target="_blank" rel="noopener noreferrer">Open Flow 1 in Figma</a></p></section>';
+}
+content.addEventListener('click',event=>{
+ const button=event.target.closest('[data-prototype-flow]');if(!button)return;
+ const section=button.closest('[data-prototype-project]'),index=Number(button.dataset.prototypeFlow);
+ const flow=interactivePrototypes[section.dataset.prototypeProject].flows[index];
+ section.querySelectorAll('[data-prototype-flow]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ const player=section.querySelector('.prototype-player'),frame=player.querySelector('iframe');
+ frame.dataset.prototypeSrc=flow.embed;frame.title='Meta interactive prototype — '+flow.label;
+ if(player.open)frame.src=flow.embed;else player.open=true;
+ section.querySelector('.prototype-flow-status').textContent=flow.label+' selected';
+ const fallback=section.querySelector('[data-prototype-fallback]');fallback.href=flow.url;fallback.textContent='Open '+flow.label+' in Figma';
+});
+
 content.addEventListener('toggle',event=>{
  const player=event.target;if(!player.matches?.('.prototype-player'))return;
  const frame=player.querySelector('iframe');

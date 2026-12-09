@@ -1012,3 +1012,5 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 
 /* Load the interactive prototype only when requested. */
 .prototype-player{border:1px solid currentColor;border-radius:10px;padding:14px 16px;margin:16px 0}.prototype-player summary{cursor:pointer;font-weight:600;min-height:44px;align-content:center}.prototype-player summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}.prototype-player iframe{display:block;width:100%;height:650px;max-height:75dvh;min-height:380px;border:0;border-radius:6px;background:#18181b}.prototype-fallback{font-size:14px!important}.prototype-fallback a{text-decoration:underline}@media(max-width:600px){.prototype-player{padding:12px}.prototype-player iframe{height:70dvh;min-height:400px}}
+
+.prototype-flow-buttons{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.prototype-flow-buttons button{min-height:44px}.prototype-flow-buttons button[aria-pressed="true"]{background:var(--project-ink,#173e63);color:var(--project-bg,#e0f4ff);border-color:currentColor}.prototype-flow-buttons button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
