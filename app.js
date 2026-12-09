@@ -142,7 +142,7 @@ function renderInteractivePrototype(id){
 
 function renderMultiFlowPrototype(id,prototype){
  const first=prototype.flows[0],escapeUrl=url=>url.replaceAll('&','&amp;');
- return '<section class="case-section interactive-prototype" data-prototype-project="'+id+'"><h3>Try the prototype</h3><p>Choose one of the three Meta flows to load its starting screen.</p><div class="prototype-flow-buttons" role="group" aria-label="Choose Meta prototype flow">'+prototype.flows.map((flow,index)=>'<button type="button" class="hero-action secondary" data-prototype-flow="'+index+'" aria-pressed="'+(index===0)+'">'+flow.label+'</button>').join('')+'</div><details class="prototype-player"><summary>Try interactive prototype</summary><p class="prototype-flow-status" role="status">Flow 1 selected</p><iframe data-prototype-src="'+escapeUrl(first.embed)+'" title="Meta interactive prototype — Flow 1" allowfullscreen loading="lazy"></iframe></details><p class="prototype-fallback"><a data-prototype-fallback href="'+escapeUrl(first.url)+'" target="_blank" rel="noopener noreferrer">Open Flow 1 in Figma</a></p></section>';
+ return '<section class="case-section interactive-prototype" data-prototype-project="'+id+'"><h3>Try the prototype</h3><p>Choose one of the three Meta flows to load its starting screen.</p><div class="prototype-flow-shell"><button type="button" class="flow-reopen" data-flow-panel-toggle aria-expanded="true" aria-controls="meta-flow-panel" hidden>Flows</button><div id="meta-flow-panel" class="prototype-flow-panel"><div class="flow-panel-heading"><strong>Flows</strong><button type="button" data-flow-panel-close aria-label="Close flow options">×</button></div><div class="prototype-flow-buttons" role="group" aria-label="Choose Meta prototype flow">'+prototype.flows.map((flow,index)=>'<button type="button" class="hero-action secondary" data-prototype-flow="'+index+'" aria-pressed="'+(index===0)+'">'+flow.label+'</button>').join('')+'</div></div><details class="prototype-player"><summary>Try interactive prototype</summary><p class="prototype-flow-status" role="status">Flow 1 selected</p><iframe data-prototype-src="'+escapeUrl(first.embed)+'" title="Meta interactive prototype — Flow 1" allowfullscreen loading="lazy"></iframe></details></div><p class="prototype-fallback"><a data-prototype-fallback href="'+escapeUrl(first.url)+'" target="_blank" rel="noopener noreferrer">Open Flow 1 in Figma</a></p></section>';
 }
 content.addEventListener('click',event=>{
  const button=event.target.closest('[data-prototype-flow]');if(!button)return;
@@ -154,6 +154,19 @@ content.addEventListener('click',event=>{
  if(player.open)frame.src=flow.embed;else player.open=true;
  section.querySelector('.prototype-flow-status').textContent=flow.label+' selected';
  const fallback=section.querySelector('[data-prototype-fallback]');fallback.href=flow.url;fallback.textContent='Open '+flow.label+' in Figma';
+});
+
+
+content.addEventListener('click',event=>{
+ const close=event.target.closest('[data-flow-panel-close]'),reopen=event.target.closest('[data-flow-panel-toggle]');
+ if(!close&&!reopen)return;
+ const shell=(close||reopen).closest('.prototype-flow-shell');
+ const panel=shell.querySelector('.prototype-flow-panel'),toggle=shell.querySelector('[data-flow-panel-toggle]');
+ const collapsed=Boolean(close);
+ panel.hidden=collapsed;toggle.hidden=!collapsed;
+ toggle.setAttribute('aria-expanded',String(!collapsed));
+ shell.classList.toggle('flows-collapsed',collapsed);
+ if(collapsed)toggle.focus({preventScroll:true});else panel.querySelector('[data-flow-panel-close]').focus({preventScroll:true});
 });
 
 content.addEventListener('toggle',event=>{

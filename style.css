@@ -1014,3 +1014,16 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 .prototype-player{border:1px solid currentColor;border-radius:10px;padding:14px 16px;margin:16px 0}.prototype-player summary{cursor:pointer;font-weight:600;min-height:44px;align-content:center}.prototype-player summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}.prototype-player iframe{display:block;width:100%;height:650px;max-height:75dvh;min-height:380px;border:0;border-radius:6px;background:#18181b}.prototype-fallback{font-size:14px!important}.prototype-fallback a{text-decoration:underline}@media(max-width:600px){.prototype-player{padding:12px}.prototype-player iframe{height:70dvh;min-height:400px}}
 
 .prototype-flow-buttons{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.prototype-flow-buttons button{min-height:44px}.prototype-flow-buttons button[aria-pressed="true"]{background:var(--project-ink,#173e63);color:var(--project-bg,#e0f4ff);border-color:currentColor}.prototype-flow-buttons button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* Flow options collapse to a persistent side tab, independent of Figma UI. */
+.prototype-flow-shell{display:grid;grid-template-columns:155px minmax(0,1fr);gap:12px;align-items:start;margin:16px 0}
+.prototype-flow-panel{border:1px solid currentColor;border-radius:8px;padding:12px}
+.flow-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.flow-panel-heading button{border:0;background:transparent;font-size:26px;min-width:44px;min-height:44px}
+.prototype-flow-panel .prototype-flow-buttons{display:flex;flex-direction:column;margin:8px 0 0}
+.prototype-flow-shell>.prototype-player{margin:0;min-width:0}
+.prototype-flow-shell.flows-collapsed{grid-template-columns:44px minmax(0,1fr)}
+.flow-reopen{writing-mode:vertical-rl;min-width:44px;min-height:90px;padding:14px 10px;border:1px solid currentColor;border-radius:8px;background:var(--project-bg,#e0f4ff);color:inherit;font-weight:600}
+.prototype-flow-panel[hidden],.flow-reopen[hidden]{display:none!important}
+.flow-reopen:focus-visible,.flow-panel-heading button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:600px){.prototype-flow-shell{grid-template-columns:110px minmax(0,1fr);gap:6px}.prototype-flow-panel{padding:7px}.prototype-flow-panel .hero-action{padding:10px;font-size:13px}.prototype-flow-shell>.prototype-player{padding:7px}.prototype-flow-shell.flows-collapsed{grid-template-columns:38px minmax(0,1fr)}.flow-reopen{min-width:38px}}
