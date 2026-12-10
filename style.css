@@ -1152,3 +1152,10 @@ body.ombre-page>nav{background:transparent}
 
 /* Distinguish design responses from project-colored gap headings. */
 #detail.has-case-study[data-project] .editorial-case .case-decisions li>p{color:#3f4f5e}
+
+/* Clear type hierarchy: project-colored headings, slate supporting text. */
+#detail.has-case-study[data-project] :is(#project-title,.editorial-case h3,.editorial-case h4,.case-problem p){color:var(--case-ink)}
+#detail.has-case-study[data-project] .editorial-case :is(p,li,dd,dt),
+#detail.has-case-study[data-project] :is(.meta,.case-subtitle,.case-kicker){color:#3f4f5e}
+#detail.has-case-study[data-project] .editorial-case .case-problem p{color:var(--case-ink)}
+#detail.has-case-study[data-project] .editorial-case :is(.case-caption,.case-context,.disclosure){color:#3f4f5e}
