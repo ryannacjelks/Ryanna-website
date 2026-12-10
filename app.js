@@ -101,7 +101,7 @@ Object.assign(caseStudies.twitch,{
 });
 Object.assign(caseStudies.meta,{
  challenge:'Group chats generate ideas for plans, but often leave details and commitments unresolved. We brought event creation and individual RSVPs into the conversation.',
- contribution:'As Product Manager/Project Leader, Member of Company Interview Team, and UX/UI Design Team Member, I conducted user interviews and competitive analysis and collaborated on the Figma prototype.',
+ contribution:'As the product manager/project leader and a member of the company interview and UX/UI design teams, I conducted user interviews and competitive analysis and collaborated on the Figma prototype.',
  outcome:'Our four-person team delivered a Figma prototype covering event creation, individual invitations, group sharing, and RSVPs. Usability and adoption impact remain unmeasured.'
 });
 Object.assign(caseStudies.sony,{
@@ -206,8 +206,8 @@ caseStudies.accenture.gaps=[
 /* Verified against presentation slides; replace earlier screen-based inferences. */
 caseStudies.twitch.gaps=[
  ['The streamer is missing from their own Hype Train','Our team designed streamer-led live challenges. The streamer plans the climb, starts it when ready, and performs each challenge when it suits the stream.'],
- ['Rewards do not belong to the community','Our team designed fan-made rewards: fans submit art, moderators shortlist it, and the streamer selects the rewards. Selected artists receive credit.'],
- ['Nobody knows the Hype Train is coming','Our team made climbs planned events that viewers can preview before they start, including goals, rewards, and a reminder option.']
+ ['Rewards do not belong to the community','Our team designed fan-made rewards: fans submit artwork, moderators create a shortlist, and the streamer selects the rewards. Selected artists receive credit.'],
+ ['Nobody knows the Hype Train is coming','Our team designed climbs as planned events. Viewers can preview the goals and rewards and set a reminder before a climb starts.']
 ];
 caseStudies.twitch.gapSource='Presentation slides 24–30 and 33–39.';
 caseStudies.twitch.challenge='Hype Train starts without warning, gives streamers little control, and offers generic rewards. Our team designed Community Climb around planned events, live streamer challenges, and fan-made rewards.';
@@ -220,12 +220,12 @@ caseStudies.meta.gapSource='Presentation slides 3, 11–18, 20–29, and 50–51
 caseStudies.sony.gaps=[
  ['Limited repeat encounters','Our team proposed mutual, temporary Crowns to increase the chance of matching with or against a player again. Implementation would require cooperation with game developers.'],
  ['Fear of outright rejection','Our team designed Rings around status icons to signal openness to new friends, with preferences set in Online Status.'],
- ['Lack of recognition across matches and games','Our team designed Familiar Faces notifications to identify players encountered before.']
+ ['Lack of recognition across matches and games','Our team designed Familiar Faces notifications to help users recognize players from previous matches.']
 ];
 caseStudies.sony.gapSource='Presentation slides 21 and 24–27; implementation limits on slide 30.';
 caseStudies.unity.gaps=[
  ['Participants wanted ways to share events','Our team added share buttons to the Event Details and Profile screens in the final prototype.'],
- ['Participants wanted their clubs visible in Profile','Our team added a Profile section listing clubs and a control for adding clubs they join.'],
+ ['Participants wanted their clubs visible in Profile','Our team added a Profile section listing students’ clubs and a control for adding new memberships.'],
  ['Participants requested a more visually appealing interface','Our team added images, event information, and a colored banner in the final prototype.']
 ];
 caseStudies.unity.gapSource='Presentation slides 11–17; final changes documented on slide 17.';
