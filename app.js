@@ -259,20 +259,23 @@ Object.values(data).forEach(project=>{
 });
 
 function renderCaseStudy(id,p){
-  const s=caseStudies[id];
-  return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml&&!interactivePrototypes[id]?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
-  '<section class="case-section"><h3>My contribution</h3><p>'+s.contribution+'</p></section>'+
-  (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
-  (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
-  (s.testing?'<section class="case-section"><h3>Testing and iteration</h3><p>'+s.testing+'</p></section>':'')+
-  caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>'+
-  (s.gaps?'<section class="case-section"><h3>UX gaps and design responses</h3><p class="case-context">'+(s.gapSource||'')+'</p><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>UX gap: '+gap+'</h4><p><strong>'+(id==='accenture'?'My response: ':'Our team’s response: ')+'</strong>'+response+'</p></li>').join('')+'</ol></section>':'')+
-  (s.componentChoices?'<section class="case-section"><h3>Interface and component choices</h3><p>'+s.componentChoices+'</p></section>':'')+
-  renderUserFlow(id)+
-  (s.evaluation?'<section class="case-section"><h3>How we would evaluate it</h3><p>'+s.evaluation+'</p></section>':'')+
-  '<section class="case-section case-outcome"><h3>Outcome</h3><p>'+s.outcome+'</p></section>'+
-  '<section class="case-section"><h3>'+(s.nextTitle||'What I would test next')+'</h3><p class="case-context">'+(s.nextContext||(s.nextStages?'Proposed roadmap from the team presentation':'Proposed next steps'))+'</p>'+(s.nextStages?'<ol>'+s.nextStages.map(([title,description])=>'<li><strong>'+title+'</strong><br>'+description+'</li>').join('')+'</ol>':'<p>'+s.next+'</p>')+'</section>'+
-  '<section class="case-section"><h3>Project context</h3><p class="disclosure">'+p.note+'</p></section></article>';
+ const s=caseStudies[id];
+ const section=(title,body,extra='')=>'<section class="case-section '+extra+'"><h3>'+title+'</h3>'+body+'</section>';
+ const overview='<div class="case-overview-grid"><section class="case-overview"><h3>Overview</h3><p>'+s.challenge+'</p></section><dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl></div>';
+ const problem=s.gaps?'<aside class="case-problem"><span class="case-kicker">The problem</span><p>'+s.gaps.map(([gap])=>gap).join('. ')+'.</p></aside>':'';
+ return '<article class="case-study editorial-case"><p class="case-subtitle">'+s.subtitle+'</p>'+overview+
+ section('My contribution','<p>'+s.contribution+'</p>')+
+ (interactivePrototypes[id]?renderInteractivePrototype(id):(p.resourcesHtml?section('Explore the prototype',p.resourcesHtml):''))+
+ ((s.research||problem)?section('Understanding the problem',(s.research?'<p>'+s.research+'</p>':'')+problem,'case-research-band'):'')+
+ section('The design',caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>','case-design-section')+
+ (s.gaps?section('From UX gaps to design decisions','<p class="case-context">'+(s.gapSource||'')+'</p><ol class="case-decisions">'+s.gaps.map(([gap,response],index)=>'<li><span class="case-kicker">Decision '+String(index+1).padStart(2,'0')+'</span><h4>'+gap+'</h4><p>'+response+'</p></li>').join('')+'</ol>'):'')+
+ (s.componentChoices?section('Interface and component choices','<p>'+s.componentChoices+'</p>'):'')+
+ renderUserFlow(id)+
+ (s.testing?section('Testing and iteration','<p>'+s.testing+'</p>'):'')+
+ section('Outcome','<p>'+s.outcome+'</p>','case-outcome')+
+ (s.evaluation?section('How we would evaluate it','<p>'+s.evaluation+'</p>'):'')+
+ section(s.nextTitle||'What I would test next','<p class="case-context">'+(s.nextContext||(s.nextStages?'Proposed roadmap from the team presentation':'Proposed next steps'))+'</p>'+(s.nextStages?'<ol>'+s.nextStages.map(([title,description])=>'<li><strong>'+title+'</strong><br>'+description+'</li>').join('')+'</ol>':'<p>'+s.next+'</p>'))+
+ section('Project context','<p class="disclosure">'+p.note+'</p>')+'</article>';
 }
 
 function openProject(id,opener){
