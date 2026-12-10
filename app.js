@@ -303,7 +303,8 @@ if(folderStack){
 
   function sizeFolders(){
     if(mobileFolderView.matches)return;
-    const tallest=Math.max(...panels.map(panel=>panel.offsetHeight));
+    folderStack.style.removeProperty('--featured-folder-height');
+    const tallest=Math.ceil(Math.max(...panels.map(panel=>panel.getBoundingClientRect().height)));
     folderStack.style.setProperty('--featured-folder-height',tallest+'px');
     const stickyTop=Math.min(64,window.innerHeight-tallest-16);
     folderStack.style.setProperty('--featured-folder-top',stickyTop+'px');
@@ -327,7 +328,10 @@ if(folderStack){
   mobileFolderView.addEventListener('change',syncMobileFolders);
   window.addEventListener('resize',sizeFolders);
   const observer=new ResizeObserver(sizeFolders);
-  panels.forEach(panel=>observer.observe(panel));
+  panels.forEach(panel=>{
+    observer.observe(panel.querySelector('.folder-header'));
+    observer.observe(panel.querySelector('.folder-body'));
+  });
   syncMobileFolders();
 }
 
