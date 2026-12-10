@@ -233,6 +233,16 @@ caseStudies.unity.componentChoices='The presentation credits the iOS 16 UI Kit f
 delete caseStudies.accenture.gaps;
 delete caseStudies.accenture.gapSource;
 
+
+/* Role labels aligned with the December 2026 uploaded résumé. */
+data.twitch.body='UX/UI Designer · Won the Twitch Design Challenge as part of a four-person team.';
+caseStudies.twitch.facts[0]=['Role','UX/UI Designer'];
+data.meta.roles=['Project Lead','UX/UI Designer'];
+caseStudies.meta.facts[0]=['Roles','Project Lead · UX/UI Designer'];
+caseStudies.meta.contribution='As project lead and a UX/UI designer, I conducted user interviews and competitive analysis and collaborated with a four-person team on the Figma prototype.';
+caseStudies.unity.facts[0]=['Role','UX/UI Designer · Team Lead'];
+data.unity.body='UX/UI Designer & Team Lead · An inclusivity-focused mobile app prototype for Indiana University’s campus.';
+
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
   return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
