@@ -1072,3 +1072,7 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 .ai-invitation .hero-action{margin-top:8px}
 @media(max-width:600px){.ai-page{padding-top:32px}.ai-intro{margin-bottom:32px}.ai-lead{font-size:17px}.ai-examples article{padding:20px}.ai-examples h3{font-size:23px}}
 @media(min-width:761px){body>nav .desktop-nav{gap:clamp(20px,4vw,60px)}}
+
+/* Shared homepage ombré on the AI and résumé page surrounds. */
+body.ombre-page{min-height:100dvh;background:radial-gradient(ellipse at 70% 35%,#e3e9ff 0,transparent 48%),radial-gradient(ellipse at 20% 80%,#ffe7e1 0,transparent 50%),#f7eafa;background-size:100% max(100vh,900px);background-repeat:no-repeat}
+body.ombre-page>nav{background:transparent}
