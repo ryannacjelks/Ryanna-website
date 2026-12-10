@@ -1230,36 +1230,38 @@ body.ombre-page>nav{background:transparent}
 .work-heading h1,.ai-intro h1,.resume-page .resume-heading h1{font-size:var(--type-page);line-height:1.15;letter-spacing:-.025em}
 @media(max-width:760px){:root{--type-project:32px;--type-section:28px;--type-card:23px;--type-label:12px}#detail.has-case-study #project-title{font-size:var(--type-project)}}
 
-/* Balanced About layout and readable education details. */
+/* Editorial About: portrait and story above a full-width education row. */
 @media screen{
- #about .aboutgrid{grid-template-columns:minmax(240px,.8fr) minmax(0,1.35fr);gap:clamp(32px,6vw,88px);align-items:start}
- #about .aboutart{width:100%;height:auto;aspect-ratio:4/5;max-width:420px;margin:12px auto 0;border-radius:200px 200px 20px 20px}
- #about .about-portrait img{height:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% center}
- #about .sticker{width:96px;height:96px;right:-14px;top:28px;font-size:25px;box-shadow:0 8px 24px #40304f12}
+ #about .aboutgrid{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.3fr);gap:clamp(32px,6vw,80px);align-items:center;max-width:1120px;margin:0 auto}
+ #about .aboutart{width:100%;height:auto;aspect-ratio:4/5;max-width:370px;margin:0 auto;background:transparent;border-radius:200px 200px 14px 14px}
+ #about .about-portrait img{display:block;width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% center;border-radius:inherit}
+ #about .sticker{width:96px;height:96px;right:-12px;top:22px;font-size:25px;background:#f6d6e1;box-shadow:0 8px 24px #40304f12}
  #about .about-copy{min-width:0}
- #about .about-copy h2{font-size:var(--type-project);line-height:1.15;margin:0 0 24px;letter-spacing:-.025em}
- #about .about-copy h2 em{display:inline-block;margin-top:5px}
- #about .about-copy>p{font-size:var(--type-body);line-height:1.7;max-width:64ch;margin:0 0 24px;color:#46564e}
- #about .about-copy>.lead{font-size:20px;line-height:1.5;color:var(--ink);margin-bottom:18px}
- #about .about-education{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:30px 0 24px}
- #about .education{border:1px solid #40304f18;border-radius:16px;padding:22px;background:#ffffff70;font-size:14px;line-height:1.6}
- #about .education strong{display:block;font-size:17px;line-height:1.4;margin:10px 0;color:var(--ink)}
- #about .education span{color:#46564e;margin-top:8px}
+ #about .about-copy h2{font-size:var(--type-project);line-height:1.15;margin:0 0 28px;letter-spacing:-.025em}
+ #about .about-copy h2 em{display:inline-block;margin-top:6px}
+ #about .about-copy>p{font-size:var(--type-body);line-height:1.75;max-width:60ch;margin:0;color:#46564e}
+ #about .about-copy>.lead{font-size:20px;line-height:1.55;color:var(--ink);margin:0 0 22px}
+ #about .about-education{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;max-width:1120px;margin:40px auto 0;border-top:1px solid #40304f30;border-bottom:1px solid #40304f30;padding:28px 0}
+ #about .education{border:0;border-radius:0;padding:0 32px 0 0;background:transparent;font-size:14px;line-height:1.65;min-width:0}
+ #about .education+.education{border-left:1px solid #40304f25;padding:0 0 0 32px}
+ #about .education strong{display:block;font-size:20px;line-height:1.4;margin:9px 0;color:var(--ink)}
+ #about .education span{display:block;color:#46564e;margin-top:7px}
  #about .education .education-label{font-size:11px;letter-spacing:.09em;font-weight:700;color:#674681;margin:0}
  #about .education .education-date{font-weight:700;color:#674681}
- #about .textlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;padding-bottom:8px}
-}
-@media screen and (max-width:1000px){
- #about .aboutgrid{grid-template-columns:minmax(200px,.7fr) minmax(0,1.3fr);gap:36px}
- #about .about-education{grid-template-columns:1fr}
+ #about .about-resume{display:flex;justify-content:center;margin-top:26px}
+ #about .about-resume-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 30px;background:#d9bde5;color:#40304f;border:1px solid transparent;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;transition:background .2s}
+ #about .about-resume-button:hover{background:#cda9dc}
+ #about .about-resume-button:focus-visible{outline:3px solid #674681;outline-offset:4px}
 }
 @media screen and (max-width:760px){
- #about .aboutgrid{grid-template-columns:1fr;gap:32px}
- #about .aboutart{max-width:300px;margin:0 auto}
- #about .about-copy h2{font-size:32px}
+ #about .aboutgrid{grid-template-columns:1fr;gap:30px}
+ #about .aboutart{max-width:280px}
+ #about .about-copy h2{font-size:32px;margin-bottom:22px}
  #about .about-copy>.lead{font-size:18px}
- #about .about-education{gap:12px;margin-top:24px}
- #about .education{padding:20px;font-size:14px}
+ #about .about-education{grid-template-columns:1fr;gap:24px;margin-top:30px;padding:24px 0}
+ #about .education{padding:0;font-size:14px}
+ #about .education+.education{border-left:0;border-top:1px solid #40304f25;padding:24px 0 0}
+ #about .education strong{font-size:20px}
  #about .sticker{right:-8px;width:84px;height:84px;font-size:22px}
  #about .sectionhead{gap:16px;flex-wrap:wrap}
 }
