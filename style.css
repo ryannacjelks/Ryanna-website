@@ -1279,7 +1279,7 @@ body.ombre-page>nav{background:transparent}
 }
 
 /* Each desktop tab travels with its folder and stays above the overlapping covers. */
-.featured-folder-tab,.folder-stack>.featured-work-all{display:none}
+.featured-folder-tab,.featured-folder-target,.folder-stack>.featured-work-all{display:none}
 @media screen and (min-width:761px){
   .folder-stack{
     --featured-gutter:max(clamp(5%,calc((100% - 760px) / 2),16.6667%),calc((100% - 1200px) / 2));
@@ -1290,6 +1290,10 @@ body.ombre-page>nav{background:transparent}
     background:#fff1e8;
   }
   .folder-stack>.folder-tabs{display:none}
+  .featured-folder-target{
+    display:block;
+    scroll-margin-top:max(0px,var(--featured-folder-top,64px));
+  }
   .folder-stack>.folder{
     position:sticky;
     top:var(--featured-folder-top,64px)!important;
@@ -1316,6 +1320,11 @@ body.ombre-page>nav{background:transparent}
     clip-path:polygon(0 0,calc(100% - var(--featured-tab-angle)) 0,100% 100%,0 100%);
     font:600 12px var(--font-body);
     white-space:nowrap;
+    text-decoration:none;
+  }
+  a.featured-folder-tab:is(:hover,:focus-visible){
+    outline:none;
+    box-shadow:inset 0 0 0 2px currentColor;
   }
   #folder-twitch{--featured-tab-offset:var(--featured-tab-step)}
   #folder-meta{--featured-tab-offset:calc(2 * var(--featured-tab-step))}
@@ -1356,5 +1365,6 @@ body.ombre-page>nav{background:transparent}
 }
 @media screen and (min-width:761px) and (prefers-reduced-motion:reduce){
   .folder-stack>.folder{position:relative;top:auto!important}
+  .featured-folder-target{scroll-margin-top:var(--featured-tab-height)}
   .folder-stack>.featured-work-all{height:0;margin-bottom:0;box-shadow:none}
 }
