@@ -1149,3 +1149,6 @@ body.ombre-page>nav{background:transparent}
 #detail.has-case-study[data-project] :is(a,button,summary):focus-visible{outline-color:var(--case-accent)}
 #detail.has-case-study[data-project] .case-pdf-phones button:focus-visible{outline-color:#fff}
 @media(max-width:600px){#detail.has-case-study[data-project] .editorial-case>.case-research-band,#detail.has-case-study[data-project] .editorial-case>.case-outcome{padding:22px 18px}#detail.has-case-study[data-project] .case-overview-grid .case-facts{padding:18px}}
+
+/* Distinguish design responses from project-colored gap headings. */
+#detail.has-case-study[data-project] .editorial-case .case-decisions li>p{color:#3f4f5e}
