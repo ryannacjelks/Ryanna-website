@@ -108,7 +108,7 @@ Object.assign(caseStudies.sony,{
  challenge:'A good match can end before a gaming connection begins. We explored low-pressure ways for players to meet again, recognize one another, and signal interest in friendship.',
  contribution:'I contributed to user research and organized the project calendar, deliverables, and presentation deck for our four-person team.',
  research:'Interviews with 12 young adult gamers surfaced two barriers: missed recognition across encounters and fear of rejection. Players’ memories of recurring lobbies informed our focus on familiarity and optional social signals.',
- outcome:'Our team delivered a three-feature concept and research-backed presentation. Crowns, Familiar Faces, and Rings remain proposed features; matchmaking changes would require game-developer support.'
+ outcome:'Our team delivered a three-feature concept and research-backed presentation. Crowns, Familiar Faces, and Rings remain proposed features; matchmaking changes would require support from game developers.'
 });
 Object.assign(caseStudies.unity,{
  challenge:'Students need an accessible starting point for campus activities and connections. Unity Hub brings events, clubs, campus locations, and personal plans into one inclusivity-focused app concept.',
@@ -137,7 +137,7 @@ interactivePrototypes.meta.flows=[{"label":"Flow 1","url":"https://www.figma.com
 function renderInteractivePrototype(id){
  const prototype=interactivePrototypes[id];if(!prototype)return '';
  if(prototype.flows)return renderMultiFlowPrototype(id,prototype);
- return '<section class="case-section interactive-prototype"><h3>Try the prototype</h3><p>Explore '+data[id].title+' in the original interactive Figma prototype.'+(id==='meta'?'':'')+'</p><details class="prototype-player"><summary>Try interactive prototype</summary><p class="case-context">Click or tap inside the prototype to explore. Use Figma’s fullscreen control for more room.</p><iframe data-prototype-src="'+prototype.embed.replaceAll('&','&amp;')+'" title="'+data[id].title+' interactive Figma prototype" allowfullscreen loading="lazy"></iframe></details><p class="prototype-fallback"><a href="'+prototype.url.replaceAll('&','&amp;')+'" target="_blank" rel="noopener noreferrer">Open prototype in Figma</a> · If the embed cannot load, use this link. Viewing follows the file’s Figma sharing permissions.</p></section>';
+ return '<section class="case-section interactive-prototype"><h3>Try the prototype</h3><p>Explore '+data[id].title+' in the original interactive Figma prototype.'+(id==='meta'?'':'')+'</p><details class="prototype-player"><summary>Try interactive prototype</summary><p class="case-context">Click or tap inside the prototype to explore. Use Figma’s full-screen control for more room.</p><iframe data-prototype-src="'+prototype.embed.replaceAll('&','&amp;')+'" title="'+data[id].title+' interactive Figma prototype" allowfullscreen loading="lazy"></iframe></details><p class="prototype-fallback"><a href="'+prototype.url.replaceAll('&','&amp;')+'" target="_blank" rel="noopener noreferrer">Open prototype in Figma</a> · If the embed cannot load, use this link. Viewing follows the file’s Figma sharing permissions.</p></section>';
 }
 
 function renderMultiFlowPrototype(id,prototype){
@@ -189,7 +189,7 @@ caseStudies.meta.gaps=[
  ['Individual commitments get lost in the group chat','Our team added accept/decline actions and a participant view to the event panel so responses stay attached to the plan.']
 ];
 caseStudies.sony.gaps=[
- ['Players lack a low-pressure way to signal interest in another match','Our team designed temporary Crowns on player profiles. Mutual Crowns would increase the chance of matching again, subject to game-developer support.'],
+ ['Players lack a low-pressure way to signal interest in another match','Our team designed temporary Crowns on player profiles. Mutual Crowns would increase the chance of matching again, subject to support from game developers.'],
  ['Players may not recognize someone from a previous game','Our team designed a Familiar Faces notification that identifies a repeat encounter when entering a game.'],
  ['Players cannot easily tell whether someone welcomes new friends','Our team added Rings around status icons, with friendship preferences set in Online Status.']
 ];
