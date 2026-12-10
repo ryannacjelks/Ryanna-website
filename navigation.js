@@ -3,6 +3,7 @@ const menuToggle=document.querySelector('.menu-toggle');
 const mobileMenu=document.querySelector('#mobile-navigation');
 if(menuToggle&&mobileMenu){
  const closeMenu=()=>mobileMenu.close();
+ document.body.classList.add('mobile-nav-ready');
  menuToggle.hidden=false;
  menuToggle.addEventListener('click',()=>{mobileMenu.showModal();menuToggle.setAttribute('aria-expanded','true')});
  mobileMenu.querySelector('.menu-close').addEventListener('click',closeMenu);

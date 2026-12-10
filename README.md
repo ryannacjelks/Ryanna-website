@@ -14,12 +14,12 @@ A portfolio of UX/UI design, human-centered computing, and community leadership,
 | 04 | Accenture North America | Product Design Job Simulation through Forage | December 2024 | All Work |
 | 05 | Unity Hub | Indiana University campus app prototype | August–November 2024 | All Work |
 
-All Work is sorted by the latest project date, newest first. The cork board and featured folders retain Twitch, Meta, and PlayStation in that order. Case-study headings show context and dates without order numbers, because featured placement and chronological gallery order differ. Unity Hub remains accessible in All Work with its full case study and screen viewer.
+All Work is sorted by the latest project date, newest first. The cork board, featured folders, and All Work start with PlayStation, Twitch, and Meta, in that order. Unity Hub remains accessible in All Work with its full case study and screen viewer.
 
 ## Roles and focus
 
-- **Twitch:** UX/UI Design Team Member on a four-person team; mobile UX and a Figma prototype.
-- **Meta:** Project Facilitator, Member of Company Interview Team, and UX/UI Design Team Member on a four-person team. Roles appear separately with star markers. Focus: user research and interface design.
+- **Twitch:** UX/UI Designer on a four-person team; mobile UX and a Figma prototype.
+- **Meta:** Project Lead and UX/UI Designer on a four-person team. Roles appear separately with star markers. Focus: user research and interface design.
 - **PlayStation:** UX/UI Design Team Member on a four-person team. Focus: presentation and user research. Ryanna organized deliverables, a project calendar, and the presentation slide deck.
 - **Unity Hub:** led a four-person team on an HCI design and programming project, including Figma wireframes and UX mockups.
 - **Accenture:** a Forage learning simulation, not employment at Accenture.
@@ -27,11 +27,11 @@ All Work is sorted by the latest project date, newest first. The cork board and 
 ## Interface and behavior
 
 - **Cork board:** textured cork, wooden frame, and pastel notes with star, heart, and controller thumbtacks. Desktop visitors can drag notes or click to open a case study. Touch visitors can scroll naturally and tap notes. On narrow screens, the notes stack vertically.
-- **Featured work:** three scroll-stacking folders with a persistent tab row and Read Case Study buttons. Narrow screens use normal vertical scrolling.
+- **Featured work:** three scroll-stacking folders with a persistent tab row and Read Case Study buttons. On mobile, aligned overlapping file-folder buttons open each project in a full-screen dialog.
 - **All Work:** five projects sorted newest first, in the order above; two columns on desktop and one on phones.
-- **Case studies:** Twitch, Meta, PlayStation, and Unity Hub share challenge, contribution, design walkthrough, user flow, outcome, proposed testing, and resource sections. PlayStation also includes a research-findings section.
+- **Case studies:** All five projects use concise opportunity, contribution, component choices, workflow, and outcome sections. Presentation-supported UX gap responses include slide references. PlayStation also includes a research-findings section.
 - **Original-screen viewer:** enlarged images, zoom, fit-to-screen, previous/next buttons, Left/Right navigation, Escape to close, and focus return. The case study stays open when the image viewer closes.
-- **Skills carousel:** computer skills, coding skills, and certificates; manual swipe, button, and keyboard navigation.
+- **Skills:** visible vertical lists for coding skills, design and software, certificates and training, and development tools.
 - **About and contact:** portrait, “people first.” sticker, education, leadership experience, resume links, and email options.
 - **Accessibility support:** skip link, visible focus styles, native dialogs, readable controls, reduced-motion preferences, forced-color focus styles, and print styles. There is no automatic cork-board animation or Play/Pause button.
 
@@ -49,7 +49,7 @@ The requested project palettes are Twitch soft violet, Meta ice blue, PlayStatio
 
 ## Visual sources and transparency
 
-| Project | Featured / gallery preview | Case-study images and inspection gallery |
+| Project | Featured / gallery preview | Clickable case-study images |
 | --- | --- | --- |
 | Twitch | AI-generated composition based on real Figma screens; labeled beneath the preview | Only the three preview-matching original interfaces: live climb, support sheet, and goal unlocked, rendered from the Figma PDF |
 | Meta | AI-generated composition based on real Figma screens; labeled beneath the preview | Only the four preview-matching original interfaces: create the event, ask individuals first, share in the group chat, and collect RSVPs, rendered from the Figma PDF |
@@ -71,7 +71,7 @@ Resource links stay inside the relevant project description.
 | --- | --- | --- | --- |
 | Twitch | `P2T5_Twitch.pdf` | `community-climb-figma.pdf` (66 pages) | Linked in case study |
 | Meta | `P1T5_Meta.pdf` | `meta-figma-export.pdf` (22 pages) | Linked in case study |
-| PlayStation | `playstation-presentation-part-1.pdf` (slides 1–23), `playstation-presentation-part-2.pdf` (24–36), `playstation-presentation-appendix.pdf` (37–59) | `playstation-connections-figma.pdf` (10 pages) | URL not supplied |
+| PlayStation | `playstation-presentation-part-1.pdf` (slides 1–23), `playstation-presentation-part-2.pdf` (24–36), `playstation-presentation-appendix.pdf` (37–59) | `playstation-connections-figma.pdf` (10 pages) | Interactive prototype linked and embedded |
 | Unity Hub | `Thesis defense (1).pdf` | Original screenshot gallery | Prototype linked in case study |
 
 The PlayStation presentation was split to meet upload limits without changing slide content. Its full deck is available across the two parts and appendix.
@@ -91,7 +91,7 @@ The contact address is **ryannajelks@gmail.com**.
 
 “Email me” expands to show an email-app link, Gmail and Outlook compose links, and a copy-address button. A read-only address field supports manual copying. Clipboard success is announced; when copying fails, the field is selected for manual copying. The links and expandable choices work without JavaScript; the copy button appears when JavaScript is active. The portfolio does not send email itself.
 
-The current resume is `ryanna-jelks-resume.pdf`, linked in three homepage locations.
+The current résumé is `ryanna-jelks-resume.pdf`. `resume.html` displays it in an embedded PDF viewer with download and same-tab fallback links. Main navigation includes Résumé on all three pages. PDF URLs are versioned after replacements.
 
 ## Source files
 
@@ -99,8 +99,11 @@ The current resume is `ryanna-jelks-resume.pdf`, linked in three homepage locati
 | --- | --- |
 | `index.html` | Cork board, featured folders, about, leadership, skills, and contact |
 | `work.html` | All Work project gallery |
+| `resume.html` | Dedicated PDF résumé page |
+| `navigation.js` | Accessible full-screen mobile menu |
+| `favicon.svg` | Browser-tab icon |
 | `style.css` | Shared layouts, responsive rules, palettes, and accessibility styles |
-| `app.js` | Project data, case studies, original-screen viewer, dialogs, folder navigation, skills carousel, board dragging, and copy-email behavior |
+| `app.js` | Project data, case studies, original-screen viewer, dialogs, folder navigation, interactive Figma players, board dragging, and copy-email behavior |
 | `images/` | Portrait, composed previews, and original prototype screenshots |
 | PDF files | Resume, presentations, and Figma exports |
 
@@ -120,7 +123,7 @@ Open [the homepage](http://localhost:8000) or [All Work](http://localhost:8000/w
 2. Update `data` for titles, dates, roles, resources, and disclosures; `caseStudies` for case-study content; and `originalScreens` for the selected screenshot gallery in `app.js`.
 3. Keep project IDs, displayed order, dates, subtitles, role labels, and image disclosures aligned across those files and this README.
 4. Keep background and accent colors aligned in `style.css`.
-5. When changing shared CSS or JavaScript, refresh its `?v=` value in both HTML pages.
+5. When changing shared CSS or JavaScript, refresh its `?v=` value in all affected HTML pages.
 6. To replace the resume, retain its filename, refresh all three resume link versions, and separately update affected website text. Replacing a PDF does not update the webpage.
 7. If the email changes, update its summary, email-app link, Gmail and Outlook recipients, read-only field, and this README. The copy handler reads the field value.
 
@@ -128,7 +131,7 @@ Open [the homepage](http://localhost:8000) or [All Work](http://localhost:8000/w
 
 GitHub Pages deploys commits pushed to `main` through the **pages build and deployment** workflow.
 
-Check the deployment result, both pages, project order, case-study entry points, selected-image counts, zoom navigation, Escape and focus return, resource targets, resume links, email controls, and skills navigation.
+Check the deployment result, all three pages, project order, case-study entry points, selected-image counts, zoom navigation, Escape and focus return, resource targets, resume links, email controls, and visible skills lists.
 
 Prior live checks covered narrow reflow at approximately 340 CSS pixels and desktop layout at 1363 CSS pixels. These checks are not a full accessibility certification or a test on every physical device.
 
@@ -143,3 +146,11 @@ Every project description includes a compact, connected step-card sequence showi
 ## Typography
 
 Atkinson Hyperlegible Next is used for body text, navigation, labels, buttons, and compact flow cards. Fraunces is used for headings and project titles, including italic accents. The full variable fonts are self-hosted under `fonts/`, with normal and italic styles, `font-display: swap`, and system fallbacks. Both SIL Open Font Licenses are included alongside the font files. Font sources: [Atkinson Hyperlegible Next](https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblenext) and [Fraunces](https://github.com/google/fonts/tree/main/ofl/fraunces). Smaller interface labels were enlarged where needed and tight heading spacing relaxed. Prototype images and PDF typography are unchanged.
+
+## Current interactive prototypes
+
+Twitch and PlayStation use on-demand Figma players. Meta has three explicit flow buttons and a collapsible “Figma flows” panel with a persistent reopen control. Figma file permissions govern access. Redundant export-PDF buttons are removed; archived exports remain in the repository. The primary screenshots open the zoom viewer without a duplicate inspection gallery.
+
+## Current education
+
+B.S. in Informatics, expected May 2027; accelerated 4+1 Master of Information Science, expected May 2028. Website roles, skills, honors, and leadership descriptions follow the latest uploaded résumé. PlayStation and Accenture remain additional portfolio projects.

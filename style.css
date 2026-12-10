@@ -965,7 +965,7 @@ nav .menu-toggle{display:none}
 #mobile-navigation button:focus-visible,#mobile-navigation a:focus-visible,nav .menu-toggle:focus-visible{outline:3px solid #075c9e;outline-offset:4px}
 html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:hidden}
 @media(max-width:760px){
- body>nav .desktop-nav{display:none}
+ body.mobile-nav-ready>nav .desktop-nav{display:none}
  body>nav .menu-toggle:not([hidden]){display:flex}
  body>nav{flex-wrap:nowrap;justify-content:space-between}
 }
@@ -1057,3 +1057,5 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
  .hero-graduation{margin-top:6px}
  .idea-hero .hero-caption .internship-interest strong{margin-top:8px}
 }
+
+.skills-list .skills-category:nth-of-type(4)>h4{color:#674681}
