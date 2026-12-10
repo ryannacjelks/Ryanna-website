@@ -260,7 +260,7 @@ Object.values(data).forEach(project=>{
 
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
-  return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
+  return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml&&!interactivePrototypes[id]?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
   '<section class="case-section"><h3>My contribution</h3><p>'+s.contribution+'</p></section>'+
   (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
   (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
