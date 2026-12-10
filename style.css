@@ -1128,3 +1128,24 @@ body.ombre-page>nav{background:transparent}
  #detail .editorial-case>.case-section{padding-block:28px}
  #detail .case-decisions li{padding:18px}
 }
+
+/* Two-tone case studies: neutral reading surface plus a unique project tint. */
+#detail[data-project="twitch"]{--case-tint:#eee4fa;--case-ink:#40304f;--case-accent:#674681}
+#detail[data-project="meta"]{--case-tint:#e0f4ff;--case-ink:#173e63;--case-accent:#075c9e}
+#detail[data-project="sony"]{--case-tint:#e5eeff;--case-ink:#17345f;--case-accent:#0f52ba}
+#detail[data-project="unity"]{--case-tint:#eee5f7;--case-ink:#382249;--case-accent:#70409b}
+#detail[data-project="accenture"]{--case-tint:#f2e5ec;--case-ink:#352130;--case-accent:#814568}
+#detail.has-case-study[data-project]{--project-bg:var(--case-tint);--project-ink:var(--case-ink);--project-accent:var(--case-accent);--description-bg:#fffdfb;background:#fffdfb;color:var(--case-ink);border-color:var(--case-accent)}
+#detail.has-case-study[data-project] :is(.meta,#project-title,.case-subtitle){color:var(--case-ink)}
+#detail.has-case-study[data-project] .editorial-case :is(h3,h4,p,li,dt,dd){color:var(--case-ink)}
+#detail.has-case-study[data-project] .editorial-case>.case-research-band,
+#detail.has-case-study[data-project] .editorial-case>.case-outcome{background:var(--case-tint);border:0;border-left:4px solid var(--case-accent);padding:30px;border-radius:0 10px 10px 0}
+#detail.has-case-study[data-project] .case-overview-grid .case-facts{background:var(--case-tint);padding:22px;border-radius:10px}
+#detail.has-case-study[data-project] .case-decisions li{background:var(--case-tint);border:0;border-top:3px solid var(--case-accent)}
+#detail.has-case-study[data-project] .case-kicker{color:var(--case-accent)}
+#detail.has-case-study[data-project] .case-problem{border-color:var(--case-accent)}
+#detail.has-case-study[data-project] .journey-step{background:var(--case-tint);color:var(--case-ink);border-color:var(--case-accent)}
+#detail.has-case-study[data-project] #close{background:#fffdfb;color:var(--case-ink);border-color:var(--case-accent)}
+#detail.has-case-study[data-project] :is(a,button,summary):focus-visible{outline-color:var(--case-accent)}
+#detail.has-case-study[data-project] .case-pdf-phones button:focus-visible{outline-color:#fff}
+@media(max-width:600px){#detail.has-case-study[data-project] .editorial-case>.case-research-band,#detail.has-case-study[data-project] .editorial-case>.case-outcome{padding:22px 18px}#detail.has-case-study[data-project] .case-overview-grid .case-facts{padding:18px}}
