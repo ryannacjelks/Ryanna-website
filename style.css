@@ -1265,3 +1265,15 @@ body.ombre-page>nav{background:transparent}
  #about .sticker{right:-8px;width:84px;height:84px;font-size:22px}
  #about .sectionhead{gap:16px;flex-wrap:wrap}
 }
+
+/* Stacked education entries with horizontal degree/detail rows. */
+@media screen{
+ #about .about-education{grid-template-columns:1fr;padding:0;gap:0}
+ #about .education{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px;padding:28px 0}
+ #about .education+.education{border-left:0;border-top:1px solid #40304f25;padding:28px 0}
+ #about .education-heading,#about .education-details{min-width:0}
+ #about .education-details>span:first-child{margin-top:0}
+}
+@media screen and (max-width:760px){
+ #about .education,#about .education+.education{grid-template-columns:1fr;gap:16px;padding:24px 0}
+}
