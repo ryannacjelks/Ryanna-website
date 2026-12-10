@@ -1159,3 +1159,11 @@ body.ombre-page>nav{background:transparent}
 #detail.has-case-study[data-project] :is(.meta,.case-subtitle,.case-kicker){color:#3f4f5e}
 #detail.has-case-study[data-project] .editorial-case .case-problem p{color:var(--case-ink)}
 #detail.has-case-study[data-project] .editorial-case :is(.case-caption,.case-context,.disclosure){color:#3f4f5e}
+
+/* Project facts form a horizontal strip beneath the overview. */
+#detail .case-overview-grid{grid-template-columns:minmax(0,1fr);gap:26px}
+#detail .case-overview p{max-width:78ch}
+#detail.has-case-study[data-project] .case-overview-grid .case-facts{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;width:100%;padding:24px}
+#detail .case-overview-grid .case-facts>div{min-width:0}
+@media(max-width:760px){#detail.has-case-study[data-project] .case-overview-grid .case-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;padding:20px}}
+@media(max-width:360px){#detail.has-case-study[data-project] .case-overview-grid .case-facts{gap:18px 12px;padding:16px}#detail .case-facts dd{font-size:14px}}
