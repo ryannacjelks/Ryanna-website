@@ -1277,3 +1277,51 @@ body.ombre-page>nav{background:transparent}
 @media screen and (max-width:760px){
  #about .education,#about .education+.education{grid-template-columns:1fr;gap:16px;padding:24px 0}
 }
+
+/* Each desktop tab travels with its folder and stays above the overlapping covers. */
+.featured-folder-tab,.featured-work-footer{display:none}
+@media screen and (min-width:761px){
+  .folder-stack{
+    --featured-tab-height:30px;
+    padding:var(--featured-tab-height) max(5%,calc((100% - 1200px) / 2)) 64px;
+    background:#fff1e8;
+  }
+  .folder-stack>.folder-tabs{display:none}
+  .folder-stack>.folder{
+    position:sticky;
+    top:var(--featured-folder-top,64px)!important;
+    min-height:0;
+    margin:0 0 72px;
+    border-top:0;
+    border-radius:0 10px 10px 10px;
+    box-shadow:0 8px 22px #3e355225;
+    scroll-margin-top:80px;
+  }
+  .folder-stack>.folder .project-visual{height:clamp(290px,44svh,435px)}
+  .folder-stack>.folder:has(:focus-visible){z-index:4!important}
+  .featured-folder-tab{
+    display:flex;
+    align-items:center;
+    position:absolute;
+    bottom:100%;
+    left:var(--featured-tab-offset,0%);
+    height:var(--featured-tab-height);
+    padding:0 24px 0 12px;
+    background:var(--folder);
+    color:var(--project-ink);
+    clip-path:polygon(0 0,calc(100% - 16px) 0,100% 100%,0 100%);
+    font:600 12px var(--font-body);
+    white-space:nowrap;
+  }
+  #folder-twitch{--featured-tab-offset:clamp(150px,18%,220px)}
+  #folder-meta{--featured-tab-offset:clamp(300px,36%,440px)}
+  .featured-work-footer{
+    display:flex;
+    justify-content:flex-end;
+    background:#fff1e8;
+    padding:28px max(5%,calc((100% - 1200px) / 2)) 56px;
+  }
+}
+@media screen and (min-width:761px) and (prefers-reduced-motion:reduce){
+  .folder-stack>.folder{position:relative;top:auto!important}
+}

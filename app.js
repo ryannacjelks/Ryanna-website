@@ -294,58 +294,40 @@ document.querySelector('#close').onclick=()=>dialog.close();dialog.addEventListe
 
 window.openPortfolioProject=openProject;
 
-/* Scroll-stacking featured folders, with a persistent tab row. */
+/* Keep the desktop folder bodies aligned as they stack. */
 const folderStack=document.querySelector('.folder-stack');
 if(folderStack){
   const buttons=[...folderStack.querySelectorAll('[data-folder]')];
   const panels=[...folderStack.querySelectorAll('article.folder')];
-  const strip=folderStack.querySelector('.folder-tabs');
-  function markFolder(id){
-    buttons.forEach(button=>{if(matchMedia('(max-width:760px)').matches)button.removeAttribute('aria-pressed');else button.setAttribute('aria-pressed',String(button.dataset.folder===id))});
-    folderStack.dataset.activeFolder=id;
-  }
-  panels.forEach(panel=>{panel.hidden=false});
-  function sizeFolders(){
-    const tabHeight=strip.getBoundingClientRect().height;
-    panels.forEach(panel=>panel.style.setProperty('--folder-stick',Math.min(tabHeight,window.innerHeight-panel.offsetHeight)+'px'));
-    updateFolder();
-  }
   const mobileFolderView=matchMedia('(max-width:760px)');
+
+  function sizeFolders(){
+    if(mobileFolderView.matches)return;
+    const tallest=Math.max(...panels.map(panel=>panel.offsetHeight));
+    const stickyTop=Math.min(64,window.innerHeight-tallest-16);
+    folderStack.style.setProperty('--featured-folder-top',stickyTop+'px');
+  }
+
   buttons.forEach(button=>{
     const title=document.createElement('strong');
     title.className='mobile-folder-title';
     title.textContent=data[button.dataset.folder].title;
     button.append(title);
+    button.removeAttribute('aria-pressed');
+    button.setAttribute('aria-haspopup','dialog');
+    button.addEventListener('click',()=>openProject(button.dataset.folder,button));
   });
+
   function syncMobileFolders(){
     folderStack.classList.toggle('mobile-folder-picker',mobileFolderView.matches);
-    buttons.forEach(button=>{
-      if(mobileFolderView.matches){button.setAttribute('aria-haspopup','dialog');button.removeAttribute('aria-pressed')}
-      else button.removeAttribute('aria-haspopup');
-    });
+    sizeFolders();
   }
-  mobileFolderView.addEventListener('change',()=>{syncMobileFolders();sizeFolders()});
-  syncMobileFolders();
-  buttons.forEach(button=>button.addEventListener('click',()=>{
-    if(mobileFolderView.matches){openProject(button.dataset.folder,button);return;}
-    const panel=document.getElementById('folder-'+button.dataset.folder);
-    if(panel){
-      let naturalTop=folderStack.getBoundingClientRect().top+window.scrollY;
-      for(const previous of panels){if(previous===panel)break;naturalTop+=previous.offsetHeight+parseFloat(getComputedStyle(previous).marginBottom||0)}
-      window.scrollTo({top:naturalTop,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
-    }
-  }));
-  let frame=0;
-  function updateFolder(){
-    frame=0;let current=panels[0];
-    const edge=strip.getBoundingClientRect().height+35;
-    panels.forEach(panel=>{if(panel.getBoundingClientRect().top<=edge)current=panel});
-    if(current)markFolder(current.id.replace('folder-',''));
-  }
-  window.addEventListener('scroll',()=>{if(!frame)frame=requestAnimationFrame(updateFolder)},{passive:true});
+
+  mobileFolderView.addEventListener('change',syncMobileFolders);
   window.addEventListener('resize',sizeFolders);
-  const observer=new ResizeObserver(sizeFolders);panels.forEach(panel=>observer.observe(panel));
-  sizeFolders();
+  const observer=new ResizeObserver(sizeFolders);
+  panels.forEach(panel=>observer.observe(panel));
+  syncMobileFolders();
 }
 
 /* Arrange individual idea cards; a click still opens the original project dialog. */
