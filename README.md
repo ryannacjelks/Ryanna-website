@@ -154,3 +154,7 @@ Twitch and PlayStation use on-demand Figma players. Meta has three explicit flow
 ## Current education
 
 B.S. in Informatics, expected May 2027; accelerated 4+1 Master of Information Science, expected May 2028. Website roles, skills, honors, and leadership descriptions follow the latest uploaded résumé. PlayStation and Accenture remain additional portfolio projects.
+
+## Self-contained project narratives
+
+Case studies now include presentation-supported research, documented usability feedback where available, and proposed evaluation measures. Presentation/deck buttons are removed from live project resources; Figma links, interactive prototypes, and clickable original screens remain. PDFs are retained in the repository as source archives. Evaluation plans and unverified fixes are not presented as measured outcomes.

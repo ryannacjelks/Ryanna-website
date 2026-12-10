@@ -243,16 +243,33 @@ caseStudies.meta.contribution='As project lead and a UX/UI designer, I conducted
 caseStudies.unity.facts[0]=['Role','UX/UI Designer · Team Lead'];
 data.unity.body='UX/UI Designer & Team Lead · An inclusivity-focused mobile app prototype for Indiana University’s campus.';
 
+
+/* Self-contained case studies, drawn from the reviewed presentations. */
+caseStudies.twitch.research='Our research focused on belonging and donation motivations. Streamer interaction, community recognition, shared experiences, and shared goals informed the concept. We kept Hype Train’s shared meter, unlockable levels, and top-supporter recognition while addressing the three gaps below.';
+caseStudies.twitch.evaluation='The team proposed comparing donations and chat activity during climbs with regular streams, and tracking how often streamers run a climb. These are evaluation plans, not measured results.';
+caseStudies.meta.research='Interviews showed that invitations to a whole group could receive silence or deflections, while successful organizers often checked with individuals first. Competitive analysis also highlighted friction from separate apps and plans outside the conversation. These findings informed the individual-first invitation step inside Messenger.';
+caseStudies.meta.testing='The team shared the prototype for qualitative usability feedback. Feedback called for finding invitees beyond the suggested people, sharing past events, and clearer date/time information in invitations. The deck documents these as feedback and refinement opportunities; it does not report task-success scores.';
+caseStudies.meta.evaluation='Proposed measures included the share of plans with zero or one reply, time to the first reply, RSVP timing, and a post-event check asking whether the event happened. The goal was to assess responses and follow-through, not assume that every invitation succeeds.';
+caseStudies.unity.research='Interviews informed the goal of connecting IU students with people, resources, and nearby events that match their interests. The prototype combined personalized discovery with campus locations and social connections.';
+caseStudies.unity.testing='Four participants attempted tasks covering onboarding, finding and liking an event, locating and RSVPing to a nearby event, and removing a saved event. Tests exposed noninteractive onboarding fields, expected horizontal scrolling, and confusion about locating liked events. The final slides explicitly document added sharing and logout controls, club information, images, and event details; they do not establish that every interaction issue was resolved.';
+caseStudies.sony.evaluation='The team proposed tracking mutual Crowns, repeat encounters, status adoption, friend-request acceptance, social pressure, and unwanted interactions. Risks included players not setting their status, repetitive crowning, and dependence on game developers for matchmaking support.';
+Object.values(data).forEach(project=>{
+ project.resourcesHtml=project.resourcesHtml.replace(/<a\b[^>]*href="[^"]*\.pdf[^"]*"[^>]*>[\s\S]*?<\/a>/g,'');
+ if(!project.resourcesHtml.replace(/<[^>]*>/g,'').trim())project.resourcesHtml='';
+});
+
 function renderCaseStudy(id,p){
   const s=caseStudies[id];
   return '<article class="case-study"><p class="case-subtitle">'+s.subtitle+'</p><section class="case-section"><h3>The opportunity</h3><p>'+s.challenge+'</p></section>'+(p.resourcesHtml?'<section class="case-section"><h3>Explore the source work</h3>'+p.resourcesHtml+'</section>':'')+renderInteractivePrototype(id)+'<dl class="case-facts">'+s.facts.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>'+
   '<section class="case-section"><h3>My contribution</h3><p>'+s.contribution+'</p></section>'+
   (p.roles?'<ul class="project-roles">'+p.roles.map(role=>'<li><span class="role-star" aria-hidden="true">✦</span>'+role+'</li>').join('')+'</ul>':'')+
   (s.research?'<section class="case-section"><h3>What we learned</h3><p>'+s.research+'</p></section>':'')+
+  (s.testing?'<section class="case-section"><h3>Testing and iteration</h3><p>'+s.testing+'</p></section>':'')+
   caseStudyVisual(id)+'<p class="case-caption">'+s.caption+'</p>'+
   (s.gaps?'<section class="case-section"><h3>UX gaps and design responses</h3><p class="case-context">'+(s.gapSource||'')+'</p><ol class="case-decisions">'+s.gaps.map(([gap,response])=>'<li><h4>UX gap: '+gap+'</h4><p><strong>'+(id==='accenture'?'My response: ':'Our team’s response: ')+'</strong>'+response+'</p></li>').join('')+'</ol></section>':'')+
   (s.componentChoices?'<section class="case-section"><h3>Interface and component choices</h3><p>'+s.componentChoices+'</p></section>':'')+
   renderUserFlow(id)+
+  (s.evaluation?'<section class="case-section"><h3>How we would evaluate it</h3><p>'+s.evaluation+'</p></section>':'')+
   '<section class="case-section case-outcome"><h3>Outcome</h3><p>'+s.outcome+'</p></section>'+
   '<section class="case-section"><h3>'+(s.nextTitle||'What I would test next')+'</h3><p class="case-context">'+(s.nextContext||(s.nextStages?'Proposed roadmap from the team presentation':'Proposed next steps'))+'</p>'+(s.nextStages?'<ol>'+s.nextStages.map(([title,description])=>'<li><strong>'+title+'</strong><br>'+description+'</li>').join('')+'</ol>':'<p>'+s.next+'</p>')+'</section>'+
   '<section class="case-section"><h3>Project context</h3><p class="disclosure">'+p.note+'</p></section></article>';
