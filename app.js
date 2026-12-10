@@ -304,6 +304,7 @@ if(folderStack){
   function sizeFolders(){
     if(mobileFolderView.matches)return;
     const tallest=Math.max(...panels.map(panel=>panel.offsetHeight));
+    folderStack.style.setProperty('--featured-folder-height',tallest+'px');
     const stickyTop=Math.min(64,window.innerHeight-tallest-16);
     folderStack.style.setProperty('--featured-folder-top',stickyTop+'px');
   }
