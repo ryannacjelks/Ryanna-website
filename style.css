@@ -145,7 +145,7 @@ body{background:white;color:black}
 .folder-nav[aria-pressed="true"]{font-weight:bold}
 .folder-nav:hover{background:#fff4db}
 .folder-nav:focus-visible{outline:0;background:#fff4db;box-shadow:inset 0 0 0 3px #785a85}
-.folder-nav-all{--project-bg:var(--all-work-bg);background:var(--project-bg);color:var(--all-work-ink);clip-path:polygon(0 0,calc(100% - 28px) 0,100% 100%,0 100%)}.folder-nav-all:focus-visible{box-shadow:inset 0 0 0 2px var(--all-work-ink)}
+.folder-nav-all{--project-bg:var(--all-work-bg);background:var(--project-bg);color:var(--all-work-ink);clip-path:polygon(0 0,calc(100% - 28px) 0,100% 100%,0 100%)}
 .folder-stack>.folder{position:relative;top:auto!important;min-height:0;isolation:auto;border-radius:0;box-shadow:none;margin:0;padding:40px 4% 55px;scroll-margin-top:80px}
 .folder-stack>.folder:before{display:none}
 .folder-stack>.folder .folder-header{grid-template-columns:1.4fr 1fr;padding-bottom:28px}
@@ -912,7 +912,6 @@ svg.ui-arrow path{stroke-width:2.6}
  .mobile-folder-picker .folder-tabs button.folder-nav:nth-child(3){margin-top:-26px;margin-left:16px;z-index:3}
  .mobile-folder-picker .folder-tabs button.folder-nav>span{display:inline-flex;font-size:22px}
  .mobile-folder-picker .folder-tabs .mobile-folder-title{display:block;flex-basis:100%;font:500 clamp(23px,6.4vw,30px)/1.2 var(--font-heading);letter-spacing:-.02em;margin-top:13px}
- .mobile-folder-picker .folder-tabs button.folder-nav:focus-visible{outline:none;box-shadow:inset 0 0 0 4px var(--project-ink)}
  .mobile-folder-picker .folder-tabs .folder-nav-all{display:flex;clip-path:none;border-radius:8px;min-height:52px;margin:18px 0 0;padding:15px 20px;width:100%;font-size:13px;z-index:4}
  .mobile-folder-picker .folder-tabs .folder-nav-all span{display:inline-flex}
 }
@@ -1326,10 +1325,6 @@ body.ombre-page>nav{background:transparent}
     white-space:nowrap;
     text-decoration:none;
   }
-  a.featured-folder-tab:is(:hover,:focus-visible){
-    outline:none;
-    box-shadow:inset 0 0 0 2px currentColor;
-  }
   #folder-twitch{--featured-tab-offset:var(--featured-tab-step)}
   #folder-meta{--featured-tab-offset:calc(2 * var(--featured-tab-step))}
   .folder-stack>.featured-work-all{
@@ -1352,16 +1347,14 @@ body.ombre-page>nav{background:transparent}
     overflow:hidden;
     clip-path:inset(50%);
   }
-  .featured-work-all .featured-folder-tab:hover,
-  .featured-work-all:focus-visible .featured-folder-tab{
-    box-shadow:inset 0 0 0 2px var(--all-work-ink);
-  }
   .folder-stack>.featured-work-all:focus-visible{outline:none}
 }
 .folder-stack .folder-tabs .folder-nav:is(:hover,:focus-visible),
 .featured-folder-tab:is(:hover,:focus-visible),
 .featured-work-all:focus-visible .featured-folder-tab{
   background:color-mix(in srgb,var(--folder,var(--project-bg)) 85%,white);
+  outline:none;
+  box-shadow:inset 0 0 0 3px currentColor;
 }
 @media screen and (max-width:760px){
   .mobile-folder-picker .folder-tabs .folder-nav-all{
