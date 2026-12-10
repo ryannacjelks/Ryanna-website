@@ -1281,9 +1281,12 @@ body.ombre-page>nav{background:transparent}
 /* Each desktop tab travels with its folder and stays above the overlapping covers. */
 .featured-folder-tab,.featured-work-footer{display:none}
 @media screen and (min-width:761px){
+  .folder-stack,.featured-work-footer{
+    --featured-gutter:max(clamp(5%,calc((100% - 760px) / 2),16.6667%),calc((100% - 1200px) / 2));
+  }
   .folder-stack{
     --featured-tab-height:30px;
-    padding:var(--featured-tab-height) max(5%,calc((100% - 1200px) / 2)) 64px;
+    padding:var(--featured-tab-height) var(--featured-gutter) 64px;
     background:#fff1e8;
   }
   .folder-stack>.folder-tabs{display:none}
@@ -1319,7 +1322,7 @@ body.ombre-page>nav{background:transparent}
     display:flex;
     justify-content:flex-end;
     background:#fff1e8;
-    padding:28px max(5%,calc((100% - 1200px) / 2)) 56px;
+    padding:28px var(--featured-gutter) 56px;
   }
 }
 @media screen and (min-width:761px) and (prefers-reduced-motion:reduce){
