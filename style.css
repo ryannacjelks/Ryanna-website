@@ -933,7 +933,7 @@ nav .brand:focus-visible{outline:2px solid currentColor;outline-offset:4px;borde
 }
 
 /* Skills stay visible in semantic vertical lists, without carousel controls. */
-.skills-list{margin-top:55px;padding-top:28px;border-top:1px solid #695b7840}.skills-list h3{margin:10px 0 28px}.skills-category{padding:22px 0;border-bottom:1px solid #695b7826}.skills-category h4{margin:0 0 12px;font-size:18px}.skills-category ul{display:block;margin:0;padding-left:22px;list-style:disc}.skills-category li{display:list-item;margin:7px 0;line-height:1.6;font-size:16px}
+.skills-list{margin-top:55px;padding-top:28px;border-top:1px solid #695b7840}.skills-list h3{margin:10px 0 28px}.skills-category{padding:22px 0;border-bottom:1px solid #695b7826}.skills-category h4{margin:0 0 12px;font-size:18px}.skills-category ul{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0;padding-inline-start:22px;list-style:disc}.skills-category li{margin:0;line-height:1.6;font-size:16px}
 
 /* Color only the toolkit category titles; retain neutral list text. */
 .skills-list .skills-category:nth-of-type(1)>h4{color:#674681}
