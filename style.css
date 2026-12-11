@@ -1105,8 +1105,9 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
   align-items:start;
   gap:clamp(20px,5vw,64px);
 }
-.ai-reflection h2{margin:0;color:#674681;font-style:italic;text-wrap:balance}
+.ai-reflection h2{align-self:center;margin:0;color:#674681;font-style:italic;text-align:center;text-wrap:balance}
 .ai-reflection p{margin:0}
+.ai-reflection p+p{margin-top:1em}
 @media(max-width:760px){
   .ai-reflection{grid-template-columns:1fr}
 }
