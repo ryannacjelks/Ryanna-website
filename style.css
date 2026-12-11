@@ -1086,10 +1086,11 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 }
 .ai-principles li{
   padding-inline-start:16px;
-  border-inline-start:3px solid var(--principle-accent,#93659f);
+  border-inline-start:3px solid var(--principle-accent,#c6a9dc);
 }
-.ai-principles li:nth-child(2){--principle-accent:#075c9e}
-.ai-principles li:nth-child(4){--principle-accent:#355d42}
+.ai-principles li:nth-child(2){--principle-accent:#a6c9e8}
+.ai-principles li:nth-child(3){--principle-accent:#efb49f}
+.ai-principles li:nth-child(4){--principle-accent:#acc9a3}
 .ai-principles strong{
   display:block;
   margin-bottom:8px;
