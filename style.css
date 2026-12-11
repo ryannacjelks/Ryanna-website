@@ -1099,6 +1099,17 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 @media(max-width:600px){
   .ai-principles{grid-template-columns:1fr;gap:20px}
 }
+.ai-reflection{
+  display:grid;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  align-items:start;
+  gap:clamp(20px,5vw,64px);
+}
+.ai-reflection h2{margin:0;color:#674681;font-style:italic;text-wrap:balance}
+.ai-reflection p{margin:0}
+@media(max-width:760px){
+  .ai-reflection{grid-template-columns:1fr}
+}
 .ai-invitation .hero-action{margin-top:8px}
 @media(max-width:600px){.ai-page{padding-top:32px}.ai-intro{margin-bottom:32px}.ai-lead{font-size:17px}.ai-examples article{padding:20px}.ai-examples h3{font-size:23px}}
 @media(min-width:761px){body>nav .desktop-nav{gap:clamp(20px,4vw,60px)}}
