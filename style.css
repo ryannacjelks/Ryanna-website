@@ -933,7 +933,26 @@ nav .brand:focus-visible{outline:2px solid currentColor;outline-offset:4px;borde
 }
 
 /* Skills stay visible in semantic vertical lists, without carousel controls. */
-.skills-list{margin-top:55px;padding-top:28px;border-top:1px solid #695b7840}.skills-list h3{margin:10px 0 28px}.skills-category{padding:22px 0;border-bottom:1px solid #695b7826}.skills-category h4{margin:0 0 12px;font-size:18px}.skills-category ul{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0;padding-inline-start:22px;list-style:disc}.skills-category li{margin:0;line-height:1.6;font-size:16px}
+.skills-list{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  column-gap:clamp(18px,3vw,42px);
+  margin-top:55px;
+  padding-top:28px;
+  border-top:1px solid #695b7840;
+}
+.skills-list>.skills-eyebrow,.skills-list>h3{grid-column:1 / -1}
+.skills-category{min-width:0;padding-block:16px}
+.skills-category h4{margin:0 0 12px;font-size:18px}
+.skills-category ul{margin:0;padding-inline-start:22px;list-style:disc}
+.skills-category li{margin:7px 0;line-height:1.6;font-size:16px}
+@media(max-width:900px){
+  .skills-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){
+  .skills-list{grid-template-columns:1fr}
+  .skills-category+.skills-category{border-top:1px solid #695b7826}
+}
 
 /* Color only the toolkit category titles; retain neutral list text. */
 .skills-list .skills-category:nth-of-type(1)>h4{color:#674681}
@@ -946,7 +965,6 @@ nav .brand{font-family:var(--font-heading);font-size:26px;font-weight:500;font-s
 
 /* Stronger toolkit heading with a tighter transition into the list. */
 .skills-list h3{font-size:clamp(32px,4vw,46px);line-height:1.15;margin:10px 0 14px;letter-spacing:-.025em}
-.skills-list .skills-category:first-of-type{padding-top:10px}
 
 /* Full-screen mobile navigation, separate from project dialogs. */
 nav .menu-toggle{display:none}
