@@ -1067,31 +1067,36 @@ html:has(#mobile-navigation[open]),body:has(#mobile-navigation[open]){overflow:h
 .ai-section{padding:32px 0;border-top:1px solid #695b7833}.ai-section h2{font-size:clamp(28px,3.5vw,40px);letter-spacing:-.025em;line-height:1.2;margin-bottom:24px}
 .ai-section p{max-width:68ch;line-height:1.75}.ai-examples{display:grid;gap:22px}.ai-examples article{padding:24px;border:1px solid #695b7826;border-radius:10px;background:#ffffff60}
 .ai-examples h3{font-size:25px;line-height:1.25;margin:12px 0}.ai-examples a{display:inline-block;text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:8px 0}
+.ai-section.ai-judgment{
+  margin:12px 0 32px;
+  padding:clamp(24px,4vw,44px);
+  border:1px solid #695b7833;
+  border-radius:18px;
+  background:#fffbf6;
+}
+.ai-judgment h2{margin:0 0 16px}
+.ai-judgment>p{margin:0}
 .ai-principles{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:14px;
-  margin:28px 0 0;
+  gap:24px clamp(24px,4vw,48px);
+  margin:32px 0 0;
   padding:0;
   list-style:none;
 }
 .ai-principles li{
-  padding:clamp(18px,3vw,30px);
-  border:1px solid #695b7833;
-  border-radius:12px;
-  background:var(--principle-paper,#fff1e8);
-  color:#3e3552;
+  padding-inline-start:16px;
+  border-inline-start:3px solid var(--principle-accent,#93659f);
 }
-.ai-principles li:nth-child(2){--principle-paper:#e0f4ff}
-.ai-principles li:nth-child(3){--principle-paper:#e1d8f4}
-.ai-principles li:nth-child(4){--principle-paper:#dcebd6}
+.ai-principles li:nth-child(2){--principle-accent:#075c9e}
+.ai-principles li:nth-child(4){--principle-accent:#355d42}
 .ai-principles strong{
   display:block;
   margin-bottom:8px;
   font:500 clamp(21px,2.5vw,28px)/1.2 var(--font-heading);
 }
 @media(max-width:600px){
-  .ai-principles{grid-template-columns:1fr;gap:10px}
+  .ai-principles{grid-template-columns:1fr;gap:20px}
 }
 .ai-invitation .hero-action{margin-top:8px}
 @media(max-width:600px){.ai-page{padding-top:32px}.ai-intro{margin-bottom:32px}.ai-lead{font-size:17px}.ai-examples article{padding:20px}.ai-examples h3{font-size:23px}}
