@@ -96,7 +96,7 @@ caseStudies.unity.componentChoices='Used a consistent lavender palette, category
 /* Employer-facing summaries: personal contribution, decisions, and honest outcomes. */
 Object.assign(caseStudies.twitch,{
  challenge:'Viewers need to understand the shared goal, how to contribute, and what their support unlocks. Community Climb connects those moments within Twitch’s mobile streaming experience.',
- contribution:'I helped identify mobile UX gaps and develop the Figma prototype with a four-person team. Our concept combined shared goals, streamer challenges, community-created rewards, and scheduled events.',
+ contribution:'As a UX/UI designer on a four-person team, I helped identify gaps in Twitch’s mobile Hype Train experience and develop a Figma prototype with streamer challenges, community-created rewards, and scheduled events.',
  outcome:'Our four-person team won the Twitch Design Challenge and delivered a Figma prototype. The concept has yet to launch, so its effect on engagement remains unmeasured.'
 });
 Object.assign(caseStudies.meta,{
@@ -239,7 +239,7 @@ data.twitch.body='UX/UI Designer · Won the Twitch Design Challenge as part of a
 caseStudies.twitch.facts[0]=['Role','UX/UI Designer'];
 data.meta.roles=['Project Lead','UX/UI Designer'];
 caseStudies.meta.facts[0]=['Roles','Project Lead · UX/UI Designer'];
-caseStudies.meta.contribution='As project lead and a UX/UI designer, I conducted user interviews and competitive analysis and collaborated with a four-person team on the Figma prototype.';
+caseStudies.meta.contribution='As project lead and a UX/UI designer, I conducted user interviews and competitive analysis to identify barriers to group event planning and communication. I worked on a four-person team to design a Figma prototype that integrates event planning into messaging apps and encourages individual RSVPs.';
 caseStudies.unity.facts[0]=['Role','UX/UI Designer · Team Lead'];
 data.unity.body='UX/UI Designer & Team Lead · An inclusivity-focused mobile app prototype for Indiana University’s campus.';
 
