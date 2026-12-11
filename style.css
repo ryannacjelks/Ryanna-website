@@ -302,7 +302,7 @@ a.folder-nav{white-space:normal;text-decoration:none}
 
 /* Render stars as real elements so they remain visible reliably. */
 .project-roles li::before{content:none}
-.project-roles .role-star{position:absolute;left:0;top:.05em;color:#78528c;font-size:13px;line-height:inherit}
+.project-roles .role-chevron{position:absolute;left:0;top:0;color:currentColor;font-size:1em;line-height:inherit}
 
 /* Small, distinct project icons in the All Work descriptions. */
 .project-dialog-heading{display:flex;align-items:center;gap:16px;clear:both;padding-top:28px;margin-bottom:22px}
@@ -381,7 +381,6 @@ body.paused .idea-card{animation-play-state:paused}
 #detail[data-project="unity"]{--description-bg:#e1d8f4;--description-accent:#50336f}
 #detail[data-project="twitch"],#detail[data-project="meta"],#detail[data-project="unity"]{background:var(--description-bg);border-color:var(--description-accent)}
 #detail[data-project] .project-dialog-icon{background:#ffffff75;color:var(--description-accent,#765295)}
-#detail[data-project] .role-star{color:var(--description-accent,#78528c)}
 
 /* Keep the board instruction label in the bottom-right corner. */
 .idea-board .board-instruction{left:auto;right:12px;bottom:10px;transform:rotate(.4deg);text-align:right}
@@ -462,7 +461,7 @@ footer{flex-wrap:wrap;font-size:11px}
  .sectionhead{font-size:11px;letter-spacing:.3px}
  .education,.experience>span{font-size:12px}
 }
-@media(forced-colors:active){a:focus-visible,button:focus-visible,.skills-track:focus-visible{outline-color:Highlight}.idea-card{border:2px solid ButtonText}.role-star{color:CanvasText}}
+@media(forced-colors:active){a:focus-visible,button:focus-visible,.skills-track:focus-visible{outline-color:Highlight}.idea-card{border:2px solid ButtonText}.role-chevron{color:CanvasText}}
 
 /* Native expandable contact choices, with a manual copy fallback. */
 .email-contact{min-width:0}
